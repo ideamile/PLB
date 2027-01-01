@@ -1,0 +1,1566 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pediatric Literature Bulletin — Vol. 1, Issue 001</title>
+  <style>
+    :root { --pri:#0D1F3C; --acc:#B07D2B; --rule:#D4DCE8; --muted:#556274; --soft:#F3F6FB; --ink:#111111; --bg:#ffffff; }
+    html.dark { --ink:#f1f5f9; --bg:#0f172a; --soft:#1e293b; --rule:#334155; --muted:#94a3b8; }
+    * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    html { scroll-behavior: smooth; }
+    /* Standalone HTML export: using native system typography (no localhost font URLs) */
+
+@page {
+  size: 210mm 297mm;
+  margin: 16mm 14mm 18mm 14mm;
+  @bottom-left {
+    content: "ideamile";
+    font-family: "BS3Sans", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  @bottom-right {
+    content: "Issue 001 — " counter(page) " / " counter(pages);
+    font-family: "BS3Sans", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+}
+@media print {
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  h1, h2, h3, h4, .art-title, .sec-head { break-after: avoid; page-break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  table:not(.toc-table):not(.art-flow-table):not(.bs3-data-table), figure, .kpi-strip, .bar-chart-box, .art-card, .art-foot { break-inside: avoid; page-break-inside: avoid; }
+  .bs3-visual.bs3-table, .bs3-data-table { break-inside: auto !important; page-break-inside: auto !important; }
+  .bs3-data-table tr { break-inside: avoid !important; page-break-inside: avoid !important; }
+  .bs3-vis-title { break-after: avoid !important; page-break-after: avoid !important; }
+  .toc-table { break-inside: auto; page-break-inside: auto; }
+  .toc-table tr { break-inside: avoid; page-break-inside: avoid; }
+  .toc-section .sec-banner { break-after: avoid; page-break-after: avoid; }
+  table, th, td { hyphens: none !important; -webkit-hyphens: none !important; overflow-wrap: normal; }
+}
+
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "IBM Plex Sans", Calibri, system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+    img, svg, table { max-width: 100%; }
+    p { orphans: 3; widows: 3; }
+    
+      body { font-size: 15px; line-height: 1.62; max-width: 740px; margin: 0 auto; padding: 0 14px 60px; }
+      .cover-page { border-radius: 14px; margin: 12px 0 20px; }
+    
+
+    /* FLAGSHIP MAGAZINE COVER PAGE (White-Page + Top Brand Banner) */
+    .cover-page {
+      background: #ffffff; color: #111827; padding: 0;
+      display: flex; flex-direction: column; justify-content: space-between;
+      position: relative; overflow: hidden;
+      border: 1px solid var(--rule);
+    }
+    html.dark .cover-page { background: #111827; color: #f8fafc; }
+    html.dark .cov-hl-ttl, html.dark .cov-headline-txt { color: #f8fafc; }
+    html.dark .cov-note { background: #1e293b; color: #cbd5e1; }
+    html.dark .cov-headline-box { background: #1e293b; }
+    .draft-ribbon { position: absolute; top: 10px; right: 12px; z-index: 5; background: #B91C1C; color: #fff; font-size: 8.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; letter-spacing: .08em; white-space: nowrap; }
+    .cover-banner {
+      background: linear-gradient(155deg, #0D1F3C 0%, #16325C 68%, #0A1830 100%); color: #ffffff;
+      padding: 20px 18px 18px;
+      border-bottom: 3pt solid var(--acc);
+      flex-shrink: 0;
+    }
+    .cov-top {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px;
+      border-bottom: 0.6pt solid rgba(255,255,255,0.24); padding-bottom: 3mm; margin-bottom: 4mm;
+      font-size: 7.8pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,0.88);
+    }
+    .cov-brand-name { text-transform: none; letter-spacing: .02em; }
+    .cover-hero {
+      border-left: 3pt solid var(--acc);
+      padding-left: 5mm;
+      margin: 0 0 4.5mm;
+    }
+    .cov-kicker { font-size: 7.6pt; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: #F3D19C; margin-bottom: 1.5mm; }
+    .cov-title {
+      font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif;
+      font-weight: 700;
+      font-size: 24px;
+      line-height: 1.08; margin: 0 0 1.8mm; letter-spacing: -0.015em; color: #ffffff;
+      overflow-wrap: break-word;
+    }
+    .cov-sub {
+      font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-style: italic;
+      font-size: 13.5px;
+      color: rgba(255,255,255,0.86); margin: 0; line-height: 1.26;
+    }
+    .cov-eic {
+      font-size: 12px;
+      color: rgba(255,255,255,0.84); margin-top: 1.8mm; font-weight: 600; letter-spacing: .01em;
+    }
+    .cov-ribbon {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 3px 8px;
+      padding: 2.2mm 4mm; border-radius: 3px;
+      background: rgba(255,255,255,0.11); border: 0.6pt solid rgba(255,255,255,0.2);
+      font-size: 8.2pt; font-weight: 600; color: rgba(255,255,255,0.94);
+    }
+    .cover-body {
+      padding: 16px 18px;
+      flex: 1 1 auto; display: flex; flex-direction: column; gap: 5mm;
+      min-height: 0; overflow: hidden;
+    }
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 7mm;
+      align-items: start;
+    }
+    .cov-sec-h {
+      font-size: 8pt; font-weight: 800; text-transform: uppercase; letter-spacing: .1em;
+      color: var(--pri); border-bottom: 1.1pt solid var(--pri); padding-bottom: 1.2mm; margin: 0 0 2.4mm;
+    }
+    html.dark .cov-sec-h { color: #e2e8f0; border-bottom-color: var(--acc); }
+    .cov-hl-card {
+      padding: 2.5mm 3.2mm; margin-bottom: 2.2mm;
+      border: 0.6pt solid var(--rule); border-left: 2.6pt solid var(--acc);
+      border-radius: 3px; background: var(--soft);
+    }
+    .cov-hl-card:last-child { margin-bottom: 0; }
+    .cov-hl-cat { font-size: 7.2pt; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 0.4mm; }
+    .cov-hl-ttl { font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-size: 9.1pt; font-weight: 700; line-height: 1.2; color: #111827; overflow-wrap: break-word; }
+    .cov-hl-src { font-size: 7.2pt; color: var(--muted); margin-top: 0.4mm; overflow-wrap: break-word; }
+    .cov-headline-box {
+      border: 0.6pt solid var(--rule); border-left: 3pt solid var(--acc);
+      background: linear-gradient(95deg, var(--soft) 0%, #ffffff 100%);
+      padding: 3mm 3.8mm; border-radius: 3px; margin-bottom: 2.6mm;
+    }
+    .cov-headline-lbl { font-size: 6.8pt; font-weight: 800; text-transform: uppercase; letter-spacing: .11em; color: var(--acc); margin-bottom: 0.8mm; }
+    .cov-headline-txt { font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-size: 9.6pt; line-height: 1.38; color: #111827; font-weight: 600; overflow-wrap: break-word; }
+    .cov-img-wrap {
+      position: relative; border-radius: 3px; overflow: hidden;
+      border: 0.75pt solid var(--rule); border-bottom: 2pt solid var(--acc); margin-bottom: 2.6mm;
+    }
+    .cov-img-wrap img { width: 100%; height: 170px; max-height: 240px; object-fit: cover; display: block; filter: contrast(1.03) saturate(0.90); }
+    .cov-img-cap { position: absolute; left: 0; right: 0; bottom: 0; font-size: 7pt; color: #ffffff; padding: 1.5mm 2.5mm; background: rgba(8,19,38,0.74); }
+    .cov-track-pills { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 2.6mm; }
+    .cov-tpill { font-size: 7.4pt; font-weight: 700; padding: 2px 7px; border-radius: 3px; background: var(--soft); border: 0.6pt solid var(--rule); color: var(--pri); white-space: nowrap; }
+    html.dark .cov-tpill { color: #e2e8f0; }
+    .cov-note { margin-top: 1.5mm; padding: 2mm 2.8mm; background: #ffffff; border: 0.6pt solid var(--rule); border-radius: 3px; font-size: 8.3pt; color: #334155; line-height: 1.36; overflow-wrap: break-word; }
+    .cov-foot-wrap { padding: 0 18px 14px; flex-shrink: 0; background: #ffffff; position: relative; z-index: 2; }
+    html.dark .cov-foot-wrap { background: #111827; }
+    .cov-foot {
+      border-top: 1.1pt solid var(--pri); padding-top: 2mm;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px;
+      font-size: 7.6pt; color: var(--muted); font-weight: 600;
+    }
+
+    /* TOC & SECTION BANNERS */
+    .sec-banner { font-size: 11.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--pri); border-bottom: 2px solid var(--pri); padding-bottom: 4px; margin: 0 0 10px; }
+    html.dark .sec-banner { color: #e2e8f0; border-bottom-color: var(--acc); }
+    .toc-scroll { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .toc-table { width: 100%; max-width: 100%; border-collapse: collapse; font-size: 8.1pt; line-height: 1.25; }
+    .toc-table th { background: var(--pri); color: #ffffff; text-align: left; padding: 4px 6px; font-size: 7.2pt; text-transform: uppercase; letter-spacing: .45px; }
+    .toc-table td { padding: 3px 6px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    .toc-link { color: var(--ink); text-decoration: none; font-weight: 700; overflow-wrap: break-word; }
+    .toc-badge-row { display: inline-block; margin-left: 5px; vertical-align: middle; }
+    .toc-sub { font-size: 7.2pt; color: var(--muted); margin-top: 1px; overflow-wrap: break-word; }
+    .art-sec-pill { display: inline-block; font-size: 7pt; font-weight: 800; letter-spacing: .5px; padding: 1.5px 6px; border-radius: 4px; text-transform: uppercase; }
+    .action-badge { font-size: 6.8pt !important; padding: 1.5px 6px !important; letter-spacing: .35px !important; }
+    .art-foot { margin-top: 5px; padding-top: 5px; font-size: 7.4pt; line-height: 1.32; break-inside: avoid; page-break-inside: avoid; }
+    .cov-overview-box { margin-top: 4mm; padding: 3mm 3.5mm; border: 0.75pt solid var(--rule); border-radius: 4px; background: var(--soft); }
+    .cov-ov-h { font-size: 7.4pt; font-weight: 800; text-transform: uppercase; letter-spacing: .55px; color: var(--pri); margin-bottom: 2mm; }
+    .cov-spec-chips { display: flex; flex-wrap: wrap; gap: 1.5mm; }
+    .cov-spec-chip { font-size: 7.3pt; line-height: 1.25; padding: 1px 6px; border-radius: 3px; border: 0.65pt solid var(--rule); background: #ffffff; color: var(--ink); }
+    .art-closing-bundle { break-inside: avoid; page-break-inside: avoid; margin-top: 6px; }
+    .art-run-clear { string-set: art-run ""; display: block; height: 0; line-height: 0; font-size: 0; overflow: hidden; }
+    .art-run-set { string-set: art-run attr(data-run-title); display: block; height: 0; line-height: 0; font-size: 0; overflow: hidden; }
+    .toc-section, .last-page { string-set: art-run ""; }
+    .meta-read-time { color: var(--muted); font-weight: 600; }
+    .art-foot-id { font-size: 6.6pt; color: var(--muted); opacity: .88; }
+    /* Native Cross-Browser (Chrome/Edge/Firefox) Running Continuation Header */
+    .art-flow-table { width: 100%; border-collapse: collapse; border-spacing: 0; table-layout: fixed; }
+    .art-flow-table > thead.art-cont-thead { display: none; }
+    /* Overlay 088: Deterministic Continuation Header & Full Page-1 Mask */
+    .art-cont-cell { padding: 0 0 2px 0; border: none; vertical-align: top; }
+    .art-cont-bar { display: flex; align-items: center; gap: 5px; font-family: "Segoe UI", system-ui, sans-serif; font-size: 7pt; line-height: 1.2; height: 16px; box-sizing: border-box; color: var(--muted); border-bottom: 0.6pt solid var(--rule); padding-bottom: 2px; margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .art-cont-sec { font-weight: 800; letter-spacing: .04em; flex-shrink: 0; }
+    .art-cont-sep { opacity: .6; flex-shrink: 0; }
+    .art-cont-ttl { font-style: italic; font-weight: 500; overflow: hidden; text-overflow: ellipsis; }
+    .art-flow-body { padding: 0; border: none; vertical-align: top; }
+    .art-page1-hdr {  }
+    .pub-article.art-quick .art-page1-hdr { background: #FAF8FF; }
+    .pub-article.art-safety .art-page1-hdr { background: #FDF5F5; }
+    html.dark .pub-article.art-quick .art-page1-hdr { background: #1E1930; }
+    html.dark .pub-article.art-safety .art-page1-hdr { background: #2A1418; }
+
+    /* Clinical Decision Action Badges & TOC Legend */
+    .action-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 7.1pt; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+      padding: 1.5px 7px; border-radius: 999px;
+      background: var(--ab-bg, #EFF6FF); border: 0.7pt solid var(--ab-bd, #BFDBFE); color: var(--ab-fg, #1E40AF);
+      white-space: nowrap; max-width: 100%;
+    }
+    .action-badge-sm { font-size: 6.5pt; padding: 1px 5.5px; }
+    .action-badge .ab-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--ab-dot, currentColor); flex-shrink: 0; }
+    html.dark .action-badge { filter: brightness(0.95) saturate(1.1); }
+
+    .action-legend-box {
+      margin-top: 9px; padding: 6px 9px;
+      background: transparent; border-top: 0.6pt solid var(--rule); border-bottom: 0.6pt solid var(--rule);
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    .action-legend-hdr { font-size: 6.7pt; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); margin-bottom: 4px; }
+    .action-legend-grid { display: grid; grid-template-columns: 1fr; gap: 3.5px 10px; }
+    .action-legend-item { display: flex; align-items: baseline; gap: 5px; font-size: 7pt; line-height: 1.3; }
+    .action-legend-desc { color: var(--muted); overflow-wrap: break-word; }
+
+    /* STRICT ZERO-HYPHENATION & ANTI-OVERFLOW TABLE RULES (WS-4 MANDATE) */
+    table, thead, tbody, tfoot, tr, th, td {
+      hyphens: none !important;
+      -webkit-hyphens: none !important;
+      -ms-hyphens: none !important;
+      word-break: normal !important;
+      overflow-wrap: break-word !important;
+    }
+    table { width: 100%; max-width: 100%; border-collapse: collapse; }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; page-break-inside: avoid; }
+
+    /* ARTICLES, EDITOR'S NOTE & FLAGSHIP TRACK VISUAL SYSTEM (Batch 5.7) */
+    .pub-article, .custom-sec, .editors-note-sec { padding-bottom: 11px; margin-bottom: 16px; max-width: 100%; }
+    .pub-article { border-top: 2.5pt solid var(--cat-pri, var(--pri)); border-bottom: 0.75pt solid var(--rule); padding-top: 10px; }
+    .pub-article.art-safety {
+      background: #FDF5F5; border: 0.85pt solid #E9BDBD; border-top: 2.5pt solid #B91C1C; border-left: 3.5pt solid #B91C1C;
+      border-radius: 4px; padding: 12px 15px;
+    }
+    .pub-article.art-quick {
+      background: #FAF8FF; border: 0.75pt solid #DDD6FE; border-top: 1.5pt solid #6D28D9; border-left: 3.5pt solid #6D28D9;
+      border-radius: 4px; padding: 11px 14px;
+    }
+    html.dark .pub-article.art-safety { background: #2A1418; border-color: #7F1D1D; }
+    html.dark .pub-article.art-quick { background: #1E1930; border-color: #4C1D95; }
+
+    .art-head-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
+    .art-tags-left, .art-tags-right { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+    .art-chip {
+      display: inline-block; font-size: 7.3pt; font-weight: 700;
+      padding: 1.5px 6.5px; border-radius: 3px; border: 0.65pt solid var(--rule);
+      background: var(--soft); color: var(--muted); max-width: 100%; overflow-wrap: break-word;
+    }
+    html.dark .art-chip { background: #1e293b; border-color: #334155; color: #cbd5e1; }
+
+    /* Full-Width Scope & Setting Banner (prevents narrow-pill clipping) */
+    .art-scope-banner {
+      display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px;
+      width: 100%; padding: 5.5px 10px; margin: -4px 0 10px;
+      background: var(--bg); border: 0.65pt solid var(--rule); border-left: 3pt solid var(--cat-pri, var(--pri));
+      border-radius: 4px; font-size: 8.3pt; line-height: 1.38;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    .art-scope-banner .scope-lbl { font-size: 7.1pt; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; flex-shrink: 0; }
+    .art-scope-banner .scope-val { color: var(--ink); font-weight: 600; overflow-wrap: break-word; flex: 1; min-width: 0; }
+
+    .editors-note-sec { background: var(--soft); border: 1px solid var(--rule); border-left: 3.5px solid var(--acc); border-radius: 6px; padding: 13px 16px; }
+    .ed-note-sig { margin-top: 10px; padding-top: 6px; border-top: 1px solid var(--rule); font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-style: italic; font-weight: 700; font-size: 9.8pt; color: var(--pri); }
+    html.dark .ed-note-sig { color: #e2e8f0; }
+
+    .track-group { margin-bottom: 16px; }
+    .track-banner {
+      position: relative; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+      border-bottom: 1.5pt solid var(--tb-col, var(--pri)); padding-bottom: 5px; margin: 0 0 11px;
+      break-after: avoid; page-break-after: avoid;
+    }
+    .track-banner::after { content: ""; position: absolute; left: 0; bottom: -1.5pt; width: 28mm; height: 2.5pt; background: var(--acc); }
+    .track-banner-left { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .track-banner-accent { width: 4px; height: 16px; border-radius: 2px; flex-shrink: 0; }
+    .track-banner-title {
+      font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-size: 13.5pt;
+      font-weight: 700; color: var(--pri); letter-spacing: -0.01em;
+    }
+    html.dark .track-banner-title { color: #f1f5f9; }
+    .track-count { font-size: 8pt; font-weight: 700; letter-spacing: .03em; background: var(--soft); border: 0.6pt solid var(--rule); padding: 1.5px 7px; border-radius: 999px; }
+
+    .art-top-rule { height: 3px; width: 42px; border-radius: 2px; margin-bottom: 6px; }
+    .art-kicker { font-size: 8.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+    .art-title { font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-size: 14.4pt; font-weight: 700; line-height: 1.24; margin: 0 0 5px; color: var(--ink); letter-spacing: -0.01em; overflow-wrap: break-word; break-after: avoid; page-break-after: avoid; }
+    .art-subtitle { font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-style: italic; font-size: 10.2pt; line-height: 1.38; color: var(--muted); margin: 0 0 7px; overflow-wrap: break-word; }
+    .art-meta-strip { width: 100%; font-size: 8.4pt; color: var(--muted); background: var(--soft); border: 1px solid var(--rule); border-left: 3px solid var(--pri); border-radius: 4px; padding: 5px 10px; margin-bottom: 10px; overflow-wrap: anywhere; }
+    .meta-link, .src-link { color: var(--pri); text-decoration: underline; text-underline-offset: 2px; font-weight: 600; }
+    html.dark .meta-link, html.dark .src-link { color: #93c5fd; }
+
+    /* Hairline-Extended Editorial Sub-Headers */
+    .sec-h {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 8.4pt; font-weight: 800; text-transform: uppercase; letter-spacing: .07em;
+      margin: 10px 0 5px; break-after: avoid; page-break-after: avoid;
+    }
+    .sec-h::after { content: ""; flex: 1; height: 0.6pt; background: var(--rule); }
+    html.dark .sec-h { color: #cbd5e1 !important; }
+    .card-kicker { font-size: 7.5pt; font-weight: 800; text-transform: uppercase; letter-spacing: .09em; margin-bottom: 4px; }
+    .sec-p { margin: 0 0 6.5px; overflow-wrap: break-word; word-wrap: break-word; }
+    .sec-p:last-child { margin-bottom: 0; }
+    .sec-ul { margin: 0 0 7.5px 17px; padding: 0; }
+    .sec-ul li { margin-bottom: 3px; overflow-wrap: break-word; }
+
+    /* Guidelines: Scope Banner, Graded Recommendation Cards & What-Changed Box */
+    .gui-scope-card {
+      background: #F0FDFA; border: 0.65pt solid #B5E4DC; border-left: 3pt solid #0F766E;
+      border-radius: 4px; padding: 9px 12px; margin: 0 0 10px;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    html.dark .gui-scope-card { background: #102A29; border-color: #115E59; }
+    .rec-list { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 10px; }
+    .rec-card {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 8px 11px;
+      background: #F4FAF8; border: 0.6pt solid #CBE5DF; border-left: 2.6pt solid #0F766E;
+      border-radius: 3px; break-inside: avoid; page-break-inside: avoid;
+    }
+    html.dark .rec-card { background: #122827; border-color: #1E4E4A; }
+    .rec-num {
+      font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-weight: 700;
+      font-size: 10pt; color: #0F766E; line-height: 1.3; flex-shrink: 0; min-width: 18px;
+    }
+    html.dark .rec-num { color: #5EEAD4; }
+    .rec-body { flex: 1; min-width: 0; }
+    .rec-txt { font-size: 9.4pt; line-height: 1.44; color: var(--ink); overflow-wrap: break-word; }
+    .rec-grades { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+    .rec-pill {
+      display: inline-block; font-size: 7.4pt; font-weight: 700;
+      padding: 1.5px 6px; border-radius: 3px; background: #ffffff; border: 0.6pt solid #99D5C9; color: #0F766E;
+    }
+    .rec-pill.alt { background: #FEF9EC; border-color: #E5CFA9; color: #9A6416; }
+    html.dark .rec-pill { background: #0f172a; border-color: #115E59; color: #5EEAD4; }
+    html.dark .rec-pill.alt { background: #2D2212; border-color: #92400E; color: #FCD34D; }
+
+    /* Research & Editorial: Clinical Snapshot Matrix, Lead-In & 2-Column Insights Split */
+    .snap-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px; margin: 0 0 10px; break-inside: avoid; page-break-inside: avoid;
+    }
+    .snap-tile {
+      background: var(--soft); border: 0.6pt solid var(--rule); border-top: 2pt solid var(--pri);
+      border-radius: 3px; padding: 6px 9px;
+    }
+    .snap-tile.snap-full { grid-column: 1 / -1; border-top-width: 0.6pt; border-left: 2.8pt solid var(--acc); background: var(--bg); }
+    .snap-lbl { display: block; font-size: 6.9pt; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 2px; }
+    .snap-val { display: block; font-size: 8.8pt; font-weight: 600; color: var(--ink); line-height: 1.32; overflow-wrap: break-word; }
+
+    .ed-lead-box {
+      background: #EEF2FF; border: 0.65pt solid #C7D2FE; border-left: 3pt solid #3730A3;
+      border-radius: 4px; padding: 9px 12px; margin: 0 0 10px;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    html.dark .ed-lead-box { background: #1B1D3B; border-color: #4338CA; }
+
+    .insights-split {
+      display: grid; grid-template-columns: 1fr;
+      gap: 8px; margin: 9px 0; align-items: start;
+    }
+    .lim-box, .changes-box {
+      background: #FCF7ED; border: 0.65pt solid #E8D5B2; border-left: 3pt solid var(--acc);
+      border-radius: 0 4px 4px 0; padding: 9px 11px;
+      font-size: 9pt; line-height: 1.44; color: var(--ink);
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    html.dark .lim-box, html.dark .changes-box { background: #292014; border-color: #78350F; }
+    .appraisal-card {
+      background: var(--soft); border: 0.65pt solid var(--rule); border-left: 3pt solid var(--pri);
+      border-radius: 0 4px 4px 0; padding: 9px 11px;
+      font-size: 9pt; line-height: 1.44; color: var(--ink);
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    html.dark .appraisal-card { background: #172033 !important; border-color: #334155 !important; }
+
+    /* Safety Alert Grid & Action Box */
+    .safety-target-grid {
+      display: grid; grid-template-columns: 1fr;
+      gap: 6px; margin: 0 0 7px; break-inside: avoid; page-break-inside: avoid;
+    }
+    .safety-tile { background: #ffffff; border: 0.7pt solid #E9BDBD; border-left: 2.5pt solid #B91C1C; border-radius: 3px; padding: 8px 10px; }
+    html.dark .safety-tile { background: #1F1215; border-color: #7F1D1D; }
+    .safety-action-box {
+      background: #ffffff; border: 0.75pt solid #E5A9A9; border-left: 3pt solid #B91C1C;
+      border-radius: 4px; padding: 9px 12px; margin: 8px 0;
+      break-inside: avoid; page-break-inside: avoid;
+    }
+    html.dark .safety-action-box { background: #1F1215; border-color: #991B1B; }
+
+    /* Quick Read — Compact Horizontal Key Metric Strip (Overlay 087) */
+    .quick-split,
+    .quick-split.quick-single {
+      display: block;
+      margin: 4px 0 6px;
+    }
+    .quick-kpi-box {
+      margin: 6px 0 4px 0;
+      padding: 5px 9px;
+      background: #FAF8F3;
+      border: none;
+      border-left: 2.5px solid #A86B18;
+      border-radius: 2px;
+      font-size: 7pt;
+      line-height: 1.30;
+      color: #2B3442;
+      overflow-wrap: anywhere;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .quick-kpi-box .card-kicker {
+      display: inline;
+      font-size: 6.2pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #8F5A12 !important;
+      margin: 0 5px 0 0;
+      white-space: nowrap;
+    }
+    .quick-kpi-box .card-kicker::after {
+      content: ":";
+    }
+    .quick-kpi-val {
+      display: inline;
+      font-family: inherit;
+      font-size: 7pt;
+      font-weight: 500;
+      color: #2B3442;
+      line-height: 1.30;
+    }
+    html.dark .quick-kpi-box { background: #292014; border-left-color: #D97706; color: #FDE68A; }
+    html.dark .quick-kpi-box .card-kicker { color: #FBBF24 !important; }
+    html.dark .quick-kpi-val { color: #FDE68A; }
+
+    /* Signature Take-Home Message Callout */
+    .takeaway-box {
+      border: 0.65pt solid var(--rule); border-left: 3.5pt solid var(--acc);
+      background: linear-gradient(95deg, #FCF7ED 0%, #FFFFFF 70%);
+      padding: 9px 13px; border-radius: 0 5px 5px 0;
+      margin: 10px 0 6px; break-inside: avoid; page-break-inside: avoid; overflow-wrap: break-word;
+    }
+    .takeaway-box.tk-safety { border-color: #E9BDBD; border-left-color: #B91C1C !important; background: linear-gradient(95deg, #FDEAEA 0%, #FFFFFF 75%); }
+    .takeaway-box.tk-guidelines { border-color: #B5E4DC; background: linear-gradient(95deg, #EEFBF8 0%, #FFFFFF 75%); }
+    .takeaway-box.tk-quick { border-color: #DDD6FE; background: linear-gradient(95deg, #F3EEFF 0%, #FFFFFF 75%); }
+    html.dark .takeaway-box { background: #1E293B !important; border-color: #334155 !important; }
+    .tk-hdr { font-size: 7.3pt; font-weight: 800; text-transform: uppercase; letter-spacing: .11em; margin-bottom: 3px; }
+    .tk-body { font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-size: 9.8pt; font-weight: 700; line-height: 1.42; color: var(--ink); }
+
+    /* Overlay 088: Allow multi-row data tables to flow across pages without orphan title boxes */
+    .vis-wrap { margin: 6px 0; break-inside: avoid; page-break-inside: avoid; max-width: 100%; }
+    .vis-wrap:has(.bs3-table) { break-inside: auto !important; page-break-inside: auto !important; }
+    .bs3-visual.bs3-table { break-inside: auto !important; page-break-inside: auto !important; }
+    .bs3-visual.bs3-table .bs3-vis-title { break-after: avoid !important; page-break-after: avoid !important; }
+    .bs3-visual.bs3-table table { break-inside: auto !important; page-break-inside: auto !important; }
+    .bs3-visual.bs3-table tr { break-inside: avoid !important; page-break-inside: avoid !important; }
+    
+    .art-foot { margin-top: 6px; padding-top: 5px; border-top: 1px dashed var(--rule); font-size: 7.2pt; color: var(--muted); line-height: 1.3; overflow-wrap: anywhere; break-inside: avoid; page-break-inside: avoid; }
+    .art-foot > div { margin-bottom: 2px; }
+
+    /* DEDICATED LAST PAGE & COLOPHON (Balanced Lower-Third Anchor) */
+    .last-page { display: flex; flex-direction: column; justify-content: space-between; gap: 10mm; }
+    .lp-upper { padding-top: 2mm; }
+    .lp-closing-box { background: var(--soft); border: 0.75pt solid var(--rule); border-left: 3pt solid var(--acc); border-radius: 5px; padding: 13px 16px; margin-bottom: 9px; break-inside: avoid; page-break-inside: avoid; }
+    .lp-closing-h { font-family: "BS3 Serif", "IBM Plex Serif", Cambria, Georgia, serif; font-size: 13pt; font-weight: 700; color: var(--pri); margin-bottom: 6px; }
+    .lp-footer-stack { margin-top: auto; display: flex; flex-direction: column; gap: 8px; break-inside: avoid; page-break-inside: avoid; }
+    .lp-next-box { font-size: 8.6pt; padding: 7px 12px; border-radius: 5px; border: 0.75pt solid var(--rule); border-left: 3pt solid var(--acc); background: var(--bg); color: var(--pri); text-align: center; break-inside: avoid; page-break-inside: avoid; }
+    .lp-colophon { background: var(--soft); border: 0.75pt solid var(--rule); border-top: 2.5pt solid var(--pri); border-radius: 5px; padding: 10px 13px; break-inside: avoid; page-break-inside: avoid; }
+    .lp-team-box { margin-bottom: 7px; padding-bottom: 6px; border-bottom: 0.6pt solid var(--rule); font-size: 7.9pt; line-height: 1.36; color: var(--ink); }
+    .lp-eic-row { margin-bottom: 3px; }
+    .lp-eic-row strong, .lp-contrib-wrap > strong, .lp-contrib-note strong { color: var(--pri); }
+    html.dark .lp-eic-row strong, html.dark .lp-contrib-wrap > strong, html.dark .lp-contrib-note strong { color: #e2e8f0; }
+    .lp-contrib-list { display: flex; flex-wrap: wrap; gap: 3px 6px; margin-top: 3px; }
+    .lp-contrib-chip { display: inline-block; background: var(--bg); border: 0.6pt solid var(--rule); border-radius: 3px; padding: 1px 5.5px; font-size: 7.3pt; }
+    .lp-contrib-role { color: var(--muted); }
+    .lp-contrib-note { margin-top: 3px; }
+    .colophon-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 4.5px 14px; font-size: 7.45pt; line-height: 1.36; color: var(--ink); }
+    .col-item { overflow-wrap: anywhere; }
+    .col-item strong { color: var(--pri); }
+    html.dark .col-item strong, html.dark .lp-closing-h, html.dark .lp-next-box { color: #e2e8f0; }
+    .col-disc { margin-top: 9px; padding-top: 7px; border-top: 1px solid var(--rule); font-size: 7.5pt; color: var(--muted); line-height: 1.38; }
+    .lp-bottom-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 10px; padding: 7px 10px; background: var(--pri); color: #ffffff; border-radius: 5px; font-size: 8pt; font-weight: 700; }
+
+    /* MOBILE HTML TOOLBAR */
+    .mob-toolbar { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--rule); padding: 10px 0; margin-bottom: 10px; }
+    .mob-brand { display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px; font-size: 14px; color: var(--pri); }
+    html.dark .mob-brand { color: #e2e8f0; }
+    .mob-controls { display: flex; gap: 6px; margin-bottom: 7px; align-items: center; }
+    .mob-controls input { flex: 1; min-width: 0; padding: 7px 10px; border: 1px solid var(--rule); border-radius: 8px; background: var(--soft); color: var(--ink); font-size: 13px; }
+    .mob-controls button, .mob-top-btn { padding: 6px 10px; border: 1px solid var(--rule); border-radius: 8px; background: var(--soft); color: var(--ink); font-size: 12px; font-weight: 700; cursor: pointer; text-decoration: none; white-space: nowrap; }
+    .mob-chips { display: flex; gap: 5px; overflow-x: auto; padding-bottom: 2px; }
+    .mchip { border: 1px solid var(--rule); background: var(--soft); color: var(--ink); border-radius: 999px; padding: 4px 10px; font-size: 11.5px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+    .mchip.active { background: var(--pri); color: #ffffff; border-color: var(--pri); }
+    @media print { .mob-toolbar { display: none !important; } }
+  </style>
+</head>
+<body>
+  
+      <div class="mob-toolbar" id="top">
+        <div class="mob-brand"><strong>Pediatric Literature Bulletin</strong><span>Issue 001</span></div>
+        <div class="mob-controls">
+          <input id="mobSearch" type="search" placeholder="Search title, journal, region..." />
+          <button id="mobThemeBtn" type="button">Dark</button>
+          <a href="#top" class="mob-top-btn" title="Back to top">Top</a>
+        </div>
+        <div class="mob-chips">
+          <button class="mchip active" data-f="all">All (17)</button>
+          <button class="mchip" data-f="Guidelines">Guidelines (4)</button><button class="mchip" data-f="Research">Research (6)</button><button class="mchip" data-f="Quick">Quick Read (7)</button>
+        </div>
+      </div>
+  <section class="cover-page">
+    
+    <div class="cover-banner">
+      <div class="cov-top">
+        <span><span class="cov-brand-name">ideamile</span> · Monthly Surveillance Edition</span>
+        <span>Vol. 1 · Issue 001</span>
+      </div>
+      <div class="cover-hero">
+        <div class="cov-kicker">Pediatrics</div>
+        <h1 class="cov-title">Pediatric Literature Bulletin</h1>
+        <p class="cov-sub">Independent Evidence-Based Clinical Literature Surveillance</p>
+        <div class="cov-eic">Editor-in-Chief: Dr. Mohammed Ali Ahmed Mohammed — MD, Pediatrics</div>
+      </div>
+      <div class="cov-ribbon">
+        <span>2027-01-05 · <strong>17 Curated Articles</strong></span>
+        <span>Literature Coverage: 2026-12-01 to 2026-12-31</span>
+      </div>
+    </div>
+
+    <div class="cover-body">
+      <div class="cover-grid">
+        <div>
+          <div class="cov-sec-h">Issue Highlights</div>
+          
+            <div class="cov-hl-card">
+              <div class="cov-hl-cat" style="color:#0F766E;">GUIDELINES</div>
+              <div class="cov-hl-ttl">2026 ILCOR Consensus: Key Pediatric and Neonatal Resuscitation Updates</div>
+              <div class="cov-hl-src">Circulation · Global</div>
+            </div>
+            <div class="cov-hl-card">
+              <div class="cov-hl-cat" style="color:#0F766E;">GUIDELINES</div>
+              <div class="cov-hl-ttl">2026 IDSA Update: Antiviral Therapy for Mild-to-Moderate Pediatric COVID-19</div>
+              <div class="cov-hl-src">Clin Infect Dis · USA</div>
+            </div>
+            <div class="cov-hl-card">
+              <div class="cov-hl-cat" style="color:#1E40AF;">RESEARCH</div>
+              <div class="cov-hl-ttl">Weekly Dihydroartemisinin-Piperaquine vs Sulfonamide Chemoprevention in Sickle Cell Anemia (H-PRIME)</div>
+              <div class="cov-hl-src">Lancet · Eastern Uganda</div>
+            </div>
+            <div class="cov-hl-card">
+              <div class="cov-hl-cat" style="color:#1E40AF;">RESEARCH</div>
+              <div class="cov-hl-ttl">Long-Term Dengue Control After City-Wide Wolbachia Deployment</div>
+              <div class="cov-hl-src">Nat Med · Indonesia</div>
+            </div>
+            <div class="cov-hl-card">
+              <div class="cov-hl-cat" style="color:#6D28D9;">QUICK READ</div>
+              <div class="cov-hl-ttl">Antibiotics for Suspected Early-Onset Sepsis in Preterm Infants: The NANO Trial</div>
+              <div class="cov-hl-src">J Pediatr</div>
+            </div>
+        </div>
+
+        <div>
+          <div class="cov-sec-h">Issue Overview</div>
+          <div class="cov-track-pills">
+            <span class="cov-tpill">Guidelines: 4</span><span class="cov-tpill">Research: 6</span><span class="cov-tpill">Quick Read: 7</span>
+          </div>
+          
+              <div class="cov-overview-box">
+                <div class="cov-ov-h">Subspecialties Covered</div>
+                <div class="cov-spec-chips"><span class="cov-spec-chip">Neonatology (4)</span><span class="cov-spec-chip">Pediatric Emergency Medicine (3)</span><span class="cov-spec-chip">Pediatric Infectious Diseases (3)</span><span class="cov-spec-chip">Pediatric Nephrology (2)</span><span class="cov-spec-chip">Vaccines &amp; Immunization (1)</span><span class="cov-spec-chip">Tropical Medicine (1)</span><span class="cov-spec-chip">Pediatric Pulmonology (1)</span><span class="cov-spec-chip">Pediatric Hematology (1)</span><span class="cov-spec-chip">Pediatric Critical Care (PICU) (1)</span></div>
+              </div>
+              
+              <div class="cov-overview-box">
+                <div class="cov-ov-h">Surveillance Standard</div>
+                <div style="font-size:7.6pt;color:var(--muted);line-height:1.4;">Source-checked clinical surveillance · Zero-exaggeration editorial review · Published independently by ideamile.</div>
+              </div>
+          
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="cov-foot-wrap">
+      <div class="cov-foot">
+        <span>ideamile · Creativity &amp; Development House</span>
+        <span>Vol. 1 · Issue 001 · 2027-01-05</span>
+      </div>
+    </div>
+  </section>
+
+  
+      <section class="toc-section">
+        <div class="sec-banner">Table of Contents</div>
+        <div class="toc-scroll">
+          <table class="toc-table">
+            <thead>
+              <tr>
+                <th style="width:20%;">Section / Track</th>
+                <th>Title &amp; Source</th>
+                <th style="width:20%;">Region / Scope</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="color:#B07D2B;font-weight:700;white-space:nowrap;">Foreword</td>
+                <td>
+                  <a class="toc-link" href="#sec-editors-note">Editor&#39;s Note</a>
+                  
+                  <div class="toc-sub">Dr. Mohammed Ali Ahmed Mohammed</div>
+                </td>
+                <td class="toc-sub">—</td>
+              </tr><tr>
+                <td style="color:#0F766E;font-weight:700;white-space:nowrap;">Guidelines</td>
+                <td>
+                  <a class="toc-link" href="#art-1">2026 ILCOR Consensus: Key Pediatric and Neonatal Resuscitation Updates</a>
+                  
+                  <div class="toc-sub">Circulation · 2026 Dec 08</div>
+                </td>
+                <td class="toc-sub">Global</td>
+              </tr><tr>
+                <td style="color:#0F766E;font-weight:700;white-space:nowrap;">Guidelines</td>
+                <td>
+                  <a class="toc-link" href="#art-2">2026 IDSA Update: Antiviral Therapy for Mild-to-Moderate Pediatric COVID-19</a>
+                  
+                  <div class="toc-sub">Clin Infect Dis · 2026 Dec 07</div>
+                </td>
+                <td class="toc-sub">USA</td>
+              </tr><tr>
+                <td style="color:#0F766E;font-weight:700;white-space:nowrap;">Guidelines</td>
+                <td>
+                  <a class="toc-link" href="#art-3">2026–2027 Pediatric COVID-19 Vaccination: AEV and CAV-AEP Consensus</a>
+                  
+                  <div class="toc-sub">An Pediatr (Engl Ed) · 2026 Dec 08</div>
+                </td>
+                <td class="toc-sub">Spain</td>
+              </tr><tr>
+                <td style="color:#0F766E;font-weight:700;white-space:nowrap;">Guidelines</td>
+                <td>
+                  <a class="toc-link" href="#art-4">Neuroprotective Management in Acute Non-Traumatic Pediatric Brain Injury: Guideline Review</a>
+                  
+                  <div class="toc-sub">J Intensive Care · 2026 Dec 21</div>
+                </td>
+                <td class="toc-sub">Global (Japan, Australia, Canada, UK)</td>
+              </tr><tr>
+                <td style="color:#1E40AF;font-weight:700;white-space:nowrap;">Research</td>
+                <td>
+                  <a class="toc-link" href="#art-5">Weekly Dihydroartemisinin-Piperaquine vs Sulfonamide Chemoprevention in Sickle Cell Anemia (H-PRIME)</a>
+                  
+                  <div class="toc-sub">Lancet · 2026 Dec 13</div>
+                </td>
+                <td class="toc-sub">Eastern Uganda</td>
+              </tr><tr>
+                <td style="color:#1E40AF;font-weight:700;white-space:nowrap;">Research</td>
+                <td>
+                  <a class="toc-link" href="#art-6">Long-Term Dengue Control After City-Wide Wolbachia Deployment</a>
+                  
+                  <div class="toc-sub">Nat Med · 2026 Dec 03</div>
+                </td>
+                <td class="toc-sub">Indonesia</td>
+              </tr><tr>
+                <td style="color:#1E40AF;font-weight:700;white-space:nowrap;">Research</td>
+                <td>
+                  <a class="toc-link" href="#art-7">Salivary C-Reactive Protein for Diagnosing Neonatal Sepsis</a>
+                  
+                  <div class="toc-sub">J Microbiol Immunol Infect · 2026 Dec 14</div>
+                </td>
+                <td class="toc-sub">Egypt, India, Iran, and Taiwan</td>
+              </tr><tr>
+                <td style="color:#1E40AF;font-weight:700;white-space:nowrap;">Research</td>
+                <td>
+                  <a class="toc-link" href="#art-8">Clinical Features for Diagnosing Radiographically Confirmed Childhood Pneumonia</a>
+                  
+                  <div class="toc-sub">Int J Infect Dis · 2026 Dec 13</div>
+                </td>
+                <td class="toc-sub">Global (HICs and LMICs)</td>
+              </tr><tr>
+                <td style="color:#1E40AF;font-weight:700;white-space:nowrap;">Research</td>
+                <td>
+                  <a class="toc-link" href="#art-9">High-Dose Erythropoietin Plus Hypothermia in Neonatal Hypoxic-Ischemic Encephalopathy</a>
+                  
+                  <div class="toc-sub">Neurol Int · 2026 Dec 19</div>
+                </td>
+                <td class="toc-sub">Global (Australia, China, Iran, New Zealand, Singapore, Taiwan, Thailand, USA)</td>
+              </tr><tr>
+                <td style="color:#1E40AF;font-weight:700;white-space:nowrap;">Research</td>
+                <td>
+                  <a class="toc-link" href="#art-10">Rituximab in Pediatric Frequently Relapsing or Steroid-Dependent Nephrotic Syndrome</a>
+                  
+                  <div class="toc-sub">Front Pediatr · 2026 12 15</div>
+                </td>
+                <td class="toc-sub">China, India, Italy, Japan, and France</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-11">Antibiotics for Suspected Early-Onset Sepsis in Preterm Infants: The NANO Trial</a>
+                  
+                  <div class="toc-sub">J Pediatr · 2026 Dec 03</div>
+                </td>
+                <td class="toc-sub">—</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-12">Household Air Pollution, Childhood Asthma, and Wheeze: Meta-Analysis</a>
+                  
+                  <div class="toc-sub">JAMA Pediatr · 2026 Dec 28</div>
+                </td>
+                <td class="toc-sub">Global (30 countries; most frequently China, US, Sweden, Canada, and United Kingdom)</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-13">Intranasal Dexmedetomidine vs Oral Chloral Hydrate for Pediatric Lumbar Puncture Sedation</a>
+                  
+                  <div class="toc-sub">Clin Pediatr (Phila) · 2026 Dec 23</div>
+                </td>
+                <td class="toc-sub">—</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-14">ShotBlocker® for Needle-Related Pain, Fear, and Anxiety in Children and Neonates</a>
+                  
+                  <div class="toc-sub">J Pain Res · 2026 12 12</div>
+                </td>
+                <td class="toc-sub">Global (primarily Turkey among included RCTs; authors in China and USA)</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-15">Iron Preparations and Adjunctive Regimens for Pediatric Iron-Deficiency Anemia</a>
+                  
+                  <div class="toc-sub">Front Nutr · 2026 12 11</div>
+                </td>
+                <td class="toc-sub">Global</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-16">Aluminum Foil Reflector–Assisted Phototherapy for Neonatal Hyperbilirubinemia</a>
+                  
+                  <div class="toc-sub">Front Pediatr · 2026 12 11</div>
+                </td>
+                <td class="toc-sub">Philippines, Indonesia, and India</td>
+              </tr><tr>
+                <td style="color:#6D28D9;font-weight:700;white-space:nowrap;">Quick Read</td>
+                <td>
+                  <a class="toc-link" href="#art-17">2026 Expert Consensus on ACTH for Pediatric Idiopathic Nephrotic Syndrome</a>
+                  
+                  <div class="toc-sub">World J Pediatr · 2026 Dec 08</div>
+                </td>
+                <td class="toc-sub">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+      </section>
+  <main>
+    
+          <section id="sec-editors-note" class="editors-note-sec sec-break">
+            <div class="art-top-rule" style="background:#B07D2B;"></div>
+            <div class="art-kicker" style="color:#B07D2B;">Editorial Foreword</div>
+            <h2 class="art-title">Editor&#39;s Note</h2>
+            <p class="sec-p">Welcome to the first issue of Pediatric Literature Bulletin (PLB).</p><p class="sec-p">Every pediatrician knows the quiet pressure of trying to stay current. Between full clinics, ward rounds, and on-call shifts, finding the time—and energy—to sift through new journals often feels out of reach. Yet the questions that come up at the bedside still deserve clear, up-to-date answers.</p><p class="sec-p">PLB begins as a modest, independent effort built by a clinician, for fellow clinicians. Each issue gathers selected studies, clinical guidelines, and—when warranted—safety alerts chosen for one simple reason: their relevance to daily pediatric care.</p><p class="sec-p">The commitment behind every summary is straightforward. Findings are reported strictly from the source data, keeping study designs, key numbers, and limitations in plain view—without hype or overstatement. When a landmark paper calls for a closer look, future issues will also include dedicated editorial appraisals.</p><p class="sec-p">This first issue is an open invitation to colleagues everywhere. Comments, critiques, and suggestions are always welcome, helping shape PLB into a steady, trustworthy companion for everyday practice.</p>
+            <div class="ed-note-sig">— Dr. Mohammed Ali Ahmed Mohammed</div>
+          </section>
+          <section id="sec-track-guidelines" class="track-group sec-break" data-track="Guidelines">
+            <div class="track-banner" style="border-bottom-color:#0F766E;--tb-col:#0F766E;">
+              <div class="track-banner-left">
+                <span class="track-banner-accent" style="background:#0F766E;"></span>
+                <span class="track-banner-title" style="color:#0F766E;">Guidelines</span>
+              </div>
+              <span class="track-count" style="color:#0F766E;">4 Articles</span>
+            </div>
+            <article id="art-1" class="pub-article art-guidelines major-art first-in-track" style="--cat-pri:#0F766E;--cat-soft:#F0FDFA;--cat-border:#B5E4DC;" data-cat="Guidelines" data-search="2026 ilcor consensus: key pediatric and neonatal resuscitation updates circulation pediatric emergency medicine global  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#0F766E;">GUIDELINES</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: 2026 ILCOR Consensus: Key Pediatric and Neonatal…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#0F766E;color:#ffffff;">GUIDELINES</span>
+          <span class="art-chip" style="border-color:#B5E4DC;color:#0F766E;background:#F0FDFA;">Pediatric Emergency Medicine</span>
+          <span class="art-chip">Global</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">2026 ILCOR Consensus: Key Pediatric and Neonatal Resuscitation Updates</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#0F766E;">Circulation &nbsp;·&nbsp; 2026 Dec 08 &nbsp;·&nbsp; Global &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43147917/" rel="noopener noreferrer">PMID 43147917</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1161/CIR.0000000000001473" rel="noopener noreferrer">DOI: 10.1161/CIR.0000000000001473</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="gui-scope-card">
+          <div class="card-kicker" style="color:#0F766E;">Guideline Scope &amp; Issuing Body</div>
+          <p class="sec-p">The International Liaison Committee on Resuscitation (ILCOR) issued its ninth annual Consensus on Science With Treatment Recommendations across six task forces (BLS, ALS, PLS, NLS, EIT, FA). This global 2026 summary covers 16 systematic reviews, 9 scoping reviews, and 21 evidence updates.</p>
+        </div><div class="sec-h" style="color:#0F766E;">Key Graded Recommendations</div><div class="rec-list"><div class="rec-card">
+        <div class="rec-num">01</div>
+        <div class="rec-body">
+          <div class="rec-txt">Pediatric active temperature management (ATM): recommended for comatose children post-OHCA/IHCA and to prevent central temperatures &gt;37.5 °C. Either 120-hour THAPCA protocol (32–34 °C for 48 h then 36–37.5 °C, or 36–37.5 °C) is suggested.</div>
+          <div class="rec-grades"><span class="rec-pill ">strong recommendation, low-certainty evidence</span><span class="rec-pill alt">weak recommendation, low-certainty evidence</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">02</div>
+        <div class="rec-body">
+          <div class="rec-txt">Pediatric epinephrine: suggested for OHCA and IHCA. Evidence is insufficient to add intra-arrest IM epinephrine.</div>
+          <div class="rec-grades"><span class="rec-pill ">weak recommendation, very low–certainty evidence</span><span class="rec-pill alt">good practice statement</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">03</div>
+        <div class="rec-body">
+          <div class="rec-txt">Neonatal vascular access: umbilical venous catheterization first at birth, or intraosseous access if unsuccessful, infeasible, or post-closure.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendations, very low–certainty evidence</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">04</div>
+        <div class="rec-body">
+          <div class="rec-txt">Neonatal simulation: respiratory function monitors may serve as an adjunct where resources permit.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, very low–certainty evidence</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">05</div>
+        <div class="rec-body">
+          <div class="rec-txt">High-risk OHCA: targeted BLS training for likely rescuers of adults and children.</div>
+          <div class="rec-grades"><span class="rec-pill ">strong recommendation, low-certainty evidence</span></div>
+        </div>
+      </div></div><div class="insights-split">
+          <div class="changes-box">
+            <div class="card-kicker" style="color:#B07D2B;">Practice Change vs. Prior Guidance</div>
+            <p class="sec-p">Pediatric ATM was upgraded from a 2022 weak recommendation (moderate-certainty evidence) to strong recommendations (low-certainty evidence). Neonatal vascular access shifted from 2020 weak recommendations to conditional recommendations stratified by umbilical vein patency. New statements address pediatric compression rate (100–120/min), IM epinephrine, and neonatal RFM training.</p>
+          </div>
+          <div class="appraisal-card" style="border-left-color:#0F766E;background:#F0FDFA;border-color:#B5E4DC;">
+            <div class="card-kicker" style="color:#0F766E;">Implementation &amp; Clinical Caveats</div>
+            <p class="sec-p">Most pediatric and neonatal recommendations rely on low- or very low–certainty evidence, lacking comparative neonatal vascular access trials or clinical outcome data for RFM training. Pediatric ATM requires ICU-level resources, and neonatal intraosseous case series report complications (9/161 [5.6%]; 11/102 [10.8%]).</p>
+          </div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-guidelines" style="border-left-color:#0F766E;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">The 2026 ILCOR CoSTR strengthens pediatric post-arrest temperature management guidance while maintaining conditional or weak recommendations for most pediatric and neonatal interventions given low evidence certainty.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43147917/" rel="noopener noreferrer">PubMed (PMID 43147917) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1161/CIR.0000000000001473" rel="noopener noreferrer">DOI: 10.1161/CIR.0000000000001473 ↗</a></div><div><strong>Funding:</strong> Not separately stated in the summary statement; co-published/copyrighted by American Heart Association, European Resuscitation Council, and ILCOR.</div><div><strong>Conflicts of Interest:</strong> Detailed Writing Group and Reviewer Disclosures are reported (pp. e853–e865); multiple members disclosed research grants, honoraria, ownership interests, or advisory roles with industry and resuscitation organizations (including ZOLL Medical, Philips Healthcare, Chiesi USA, Fisher and Paykel Healthcare, Verathon Medical, Laerdal Foundation, AHA, and ERC).</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-2" class="pub-article art-guidelines major-art " style="--cat-pri:#0F766E;--cat-soft:#F0FDFA;--cat-border:#B5E4DC;" data-cat="Guidelines" data-search="2026 idsa update: antiviral therapy for mild-to-moderate pediatric covid-19 clin infect dis pediatric infectious diseases usa  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#0F766E;">GUIDELINES</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: 2026 IDSA Update: Antiviral Therapy for…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#0F766E;color:#ffffff;">GUIDELINES</span>
+          <span class="art-chip" style="border-color:#B5E4DC;color:#0F766E;background:#F0FDFA;">Pediatric Infectious Diseases</span>
+          <span class="art-chip">USA</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">2026 IDSA Update: Antiviral Therapy for Mild-to-Moderate Pediatric COVID-19</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#0F766E;">Clin Infect Dis &nbsp;·&nbsp; 2026 Dec 07 &nbsp;·&nbsp; USA &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43147590/" rel="noopener noreferrer">PMID 43147590</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1093/cid/ciag616" rel="noopener noreferrer">DOI: 10.1093/cid/ciag616</a> &nbsp;·&nbsp; <span class="meta-read-time">~2 min read</span></div>
+      
+          </div>
+      <div class="gui-scope-card">
+          <div class="card-kicker" style="color:#0F766E;">Guideline Scope &amp; Issuing Body</div>
+          <p class="sec-p">Infectious Diseases Society of America (IDSA; endorsed by Pediatric Infectious Diseases Society, Society for Healthcare Epidemiology, and Society for Critical Care Medicine); target population: infants (&lt;12 months), children (12 months to &lt;12 years), and adolescents (12 to &lt;18 years) with mild to moderate COVID-19 (SpO2 &gt;94% on room air, no supplemental oxygen); US-focused guideline update with FDA approval/Emergency Use Authorization (EUA) remarks.</p>
+        </div><div class="sec-h" style="color:#0F766E;">Key Graded Recommendations</div><div class="rec-list"><div class="rec-card">
+        <div class="rec-num">01</div>
+        <div class="rec-body">
+          <div class="rec-txt">Nirmatrelvir/ritonavir (adolescents 12 to &lt;18 years, ≥40 kg): high risk for progression — recommend over no antiviral treatment.</div>
+          <div class="rec-grades"><span class="rec-pill ">strong recommendation, moderate certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">02</div>
+        <div class="rec-body">
+          <div class="rec-txt">Nirmatrelvir/ritonavir (adolescents 12 to &lt;18 years, ≥40 kg): several factors with increased but not high risk — suggest over no antiviral treatment.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, low certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">03</div>
+        <div class="rec-body">
+          <div class="rec-txt">Nirmatrelvir/ritonavir (adolescents 12 to &lt;18 years, ≥40 kg): no risk factors or only 1 increased-risk factor — suggest against use.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, low certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">04</div>
+        <div class="rec-body">
+          <div class="rec-txt">Remdesivir (infants, children, adolescents): high risk for progression — recommend over no antiviral treatment.</div>
+          <div class="rec-grades"><span class="rec-pill ">strong recommendation, moderate certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">05</div>
+        <div class="rec-body">
+          <div class="rec-txt">Remdesivir (infants): any factor(s) with increased but not high risk — suggest over no antiviral treatment.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, low certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">06</div>
+        <div class="rec-body">
+          <div class="rec-txt">Remdesivir (children or adolescents): several factors with increased but not high risk — suggest over no antiviral treatment.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, low certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">07</div>
+        <div class="rec-body">
+          <div class="rec-txt">Remdesivir (children or adolescents): only 1 factor with increased but not high risk — suggest against use.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, low certainty</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">08</div>
+        <div class="rec-body">
+          <div class="rec-txt">Remdesivir (infants, children, adolescents): no risk factors — suggest against use.</div>
+          <div class="rec-grades"><span class="rec-pill ">conditional recommendation, low certainty</span></div>
+        </div>
+      </div></div><div class="insights-split">
+          <div class="changes-box">
+            <div class="card-kicker" style="color:#B07D2B;">Practice Change vs. Prior Guidance</div>
+            <p class="sec-p">Presents 8 new GRADE recommendations for nirmatrelvir/ritonavir and remdesivir in pediatric mild to moderate COVID-19 after literature reviews in September 2024 and June 2025.</p>
+          </div>
+          <div class="appraisal-card" style="border-left-color:#0F766E;background:#F0FDFA;border-color:#B5E4DC;">
+            <div class="card-kicker" style="color:#0F766E;">Implementation &amp; Clinical Caveats</div>
+            <p class="sec-p">Evidence is extrapolated largely from adult trials (mostly pre-Omicron, unvaccinated outpatients); nirmatrelvir/ritonavir lacks FDA pediatric approval (EUA for ages 12–18 years, &gt;=40 kg, within 5 days), requires CYP3A4 screening and eGFR renal adjustments, and lacks liquid or crushable tablets. Remdesivir requires 3-day intravenous infusions with access and cost barriers; serious adverse events crossed null for nirmatrelvir/ritonavir (RR 0.52, 0.20–1.35) and reached 1.00 for remdesivir (RR 0.78, 0.61–1.00).</p>
+          </div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-guidelines" style="border-left-color:#0F766E;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">IDSA supports targeted antiviral therapy only for higher-risk pediatric mild to moderate COVID-19 based on extrapolated evidence, while suggesting against use in lower-risk children; drug interactions, renal dosing, and infusion logistics govern real-world care.</div>
+      </div><footer class="art-foot"><div><strong>Reference:</strong> Nakamura MM, Chiotos K, MacBrayne C, Willis Z, Wolf J, et al. 2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Infants, Children, and Adolescents. Clin Infect Dis. 2026 Dec 07. PMID: 43147590. doi:10.1093/cid/ciag616</div><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43147590/" rel="noopener noreferrer">PubMed (PMID 43147590) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1093/cid/ciag616" rel="noopener noreferrer">DOI: 10.1093/cid/ciag616 ↗</a></div><div><strong>Funding:</strong> Supported by the Infectious Diseases Society of America; funded in whole or in part with federal funds from the National Cancer Institute, National Institutes of Health, under Contract No. 75N91019D00024.</div><div><strong>Conflicts of Interest:</strong> Disclosed non-COVID advisory/consultant roles (R.B., E.S.D., D.V.G., S.S., P.T.) and outpatient antiviral roles not involving nirmatrelvir/ritonavir or remdesivir (R.B., K.C., A.Y.K., S.S., P.T.); non-financial COIs for E.S.D. (ensitrelvir) and K.C. (nirmatrelvir/ritonavir, recused from voting); no disclosures reported for most panelists including chair and vice chair; R.P. recused from peer review.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-3" class="pub-article art-guidelines major-art " style="--cat-pri:#0F766E;--cat-soft:#F0FDFA;--cat-border:#B5E4DC;" data-cat="Guidelines" data-search="2026–2027 pediatric covid-19 vaccination: aev and cav-aep consensus an pediatr (engl ed) vaccines &amp; immunization spain  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#0F766E;">GUIDELINES</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: 2026–2027 Pediatric COVID-19 Vaccination: AEV and…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#0F766E;color:#ffffff;">GUIDELINES</span>
+          <span class="art-chip" style="border-color:#B5E4DC;color:#0F766E;background:#F0FDFA;">Vaccines &amp; Immunization</span>
+          <span class="art-chip">Spain</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">2026–2027 Pediatric COVID-19 Vaccination: AEV and CAV-AEP Consensus</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#0F766E;">An Pediatr (Engl Ed) &nbsp;·&nbsp; 2026 Dec 08 &nbsp;·&nbsp; Spain &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43154936/" rel="noopener noreferrer">PMID 43154936</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1016/j.anpede.2026.504420" rel="noopener noreferrer">DOI: 10.1016/j.anpede.2026.504420</a> &nbsp;·&nbsp; <span class="meta-read-time">~2 min read</span></div>
+      
+          </div>
+      <div class="gui-scope-card">
+          <div class="card-kicker" style="color:#0F766E;">Guideline Scope &amp; Issuing Body</div>
+          <p class="sec-p">Spanish Association of Vaccinology (AEV) and Advisory Committee on Vaccines and Immunizations of the Spanish Association of Pediatrics (CAV-AEP); target population: children and adolescents with risk conditions (from 6 months or 12 years depending on condition, plus household contacts/caregivers of any age); Spain (2026–2027 campaign).</p>
+        </div><div class="sec-h" style="color:#0F766E;">Key Graded Recommendations</div><div class="rec-list"><div class="rec-card">
+        <div class="rec-num">01</div>
+        <div class="rec-body">
+          <div class="rec-txt">General schedule: Administer a single COVID-19 vaccine dose to eligible at-risk patients regardless of prior doses or infections, at least 3 months after the last documented dose or infection.</div>
+          <div class="rec-grades"><span class="rec-pill ">no GRADE ratings reported</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">02</div>
+        <div class="rec-body">
+          <div class="rec-txt">Severe immunosuppression: Consider an additional dose at least 3 months after the previous dose.</div>
+          <div class="rec-grades"><span class="rec-pill ">no GRADE ratings reported</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">03</div>
+        <div class="rec-body">
+          <div class="rec-txt">Children aged 6–59 months (high-risk, unexposed/unvaccinated): Administer a 2-dose primary series at least 8 weeks apart.</div>
+          <div class="rec-grades"><span class="rec-pill ">no GRADE ratings reported</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">04</div>
+        <div class="rec-body">
+          <div class="rec-txt">Hematopoietic stem cell transplantation or CAR T-cell therapy: Administer a 3-dose series regardless of age or prior history, with doses 3 weeks and 8 weeks apart per Table 2 footnote.</div>
+          <div class="rec-grades"><span class="rec-pill ">no GRADE ratings reported</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">05</div>
+        <div class="rec-body">
+          <div class="rec-txt">Platform restrictions: Use mRNA vaccines (Comirnaty) for children aged &lt;12 years and pregnant adolescents/women; Bimervax is for ages &gt;=12 years.</div>
+          <div class="rec-grades"><span class="rec-pill ">no GRADE ratings reported</span></div>
+        </div>
+      </div></div><div class="insights-split">
+          <div class="changes-box">
+            <div class="card-kicker" style="color:#B07D2B;">Practice Change vs. Prior Guidance</div>
+            <p class="sec-p">Shifted in Spain from universal campaigns (adolescents &gt;=12 years in June 2021; children 5–11 years in December 2021) to risk-restricted vaccination (July 2023), adapting 2026–2027 prevention to sustained low-level year-round circulation (XFG 69.1% of detections; BA.3.2 7.3% since week 2/2026) and XFG-preferred vaccine composition.</p>
+          </div>
+          <div class="appraisal-card" style="border-left-color:#0F766E;background:#F0FDFA;border-color:#B5E4DC;">
+            <div class="card-kicker" style="color:#0F766E;">Implementation &amp; Clinical Caveats</div>
+            <p class="sec-p">Surveillance lacks age and condition disaggregation; 2025–2026 ministry estimates (210,000 cases, 5,300 hospitalizations, 250 ICU admissions, 480 deaths) are largely population-level estimates. Influenza coadministration safety is extrapolated from adults; Murcia reactogenicity data (14.6% vs 27.3%, P &lt; .001) derive from 578 adults. Multi-dose vials limit opportunistic delivery.</p><p class="sec-p">Eligible Risk Groups (Spain 2026–2027): ≥6 months: immunosuppression (inborn immunity errors, HSCT/CAR T-cell, solid organ transplant, HIV, active cancer, dialysis/transplant-dependent CKD), severe chronic cardiovascular, respiratory, or neurologic/neuromuscular disease. ≥12 years: diabetes, morbid obesity (BMI ≥35; children z-score ≥3), CKD stages 3–5/nephrotic syndrome, hemoglobinopathies/coagulation disorders or multi-transfusion recipients, asplenia, chronic liver disease, or Down syndrome/cognitive disability. Pregnant adolescents: any trimester (preferably second). Any age: household contacts/caregivers of at-risk patients and institutionalized or disability day-center minors.</p>
+          </div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-guidelines" style="border-left-color:#0F766E;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Lower population-level severity does not eliminate individual risk of hospitalization, decompensation, multisystem inflammatory syndrome in children, or long COVID in vulnerable youth. Maintaining risk-based vaccination with structured registries and explicit clinic recommendations supports equity.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43154936/" rel="noopener noreferrer">PubMed (PMID 43154936) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1016/j.anpede.2026.504420" rel="noopener noreferrer">DOI: 10.1016/j.anpede.2026.504420 ↗</a></div><div><strong>Funding:</strong> No funding.</div><div><strong>Conflicts of Interest:</strong> None declared.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-4" class="pub-article art-guidelines major-art " style="--cat-pri:#0F766E;--cat-soft:#F0FDFA;--cat-border:#B5E4DC;" data-cat="Guidelines" data-search="neuroprotective management in acute non-traumatic pediatric brain injury: guideline review j intensive care pediatric critical care (picu) global (japan, australia, canada, uk)  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#0F766E;">GUIDELINES</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Neuroprotective Management in Acute Non-Traumatic…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#0F766E;color:#ffffff;">GUIDELINES</span>
+          <span class="art-chip" style="border-color:#B5E4DC;color:#0F766E;background:#F0FDFA;">Pediatric Critical Care (PICU)</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Neuroprotective Management in Acute Non-Traumatic Pediatric Brain Injury: Guideline Review</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#0F766E;">J Intensive Care &nbsp;·&nbsp; 2026 Dec 21 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43224569/" rel="noopener noreferrer">PMID 43224569</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1186/s40560-026-00974-4" rel="noopener noreferrer">DOI: 10.1186/s40560-026-00974-4</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13891187/" rel="noopener noreferrer">PMC13891187</a> &nbsp;·&nbsp; <span class="meta-read-time">~2 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#0F766E;"><span class="scope-lbl" style="color:#0F766E;">Scope &amp; Setting</span><span class="scope-val">Global (Japan, Australia, Canada, UK)</span></div>
+          </div>
+      <div class="gui-scope-card">
+          <div class="card-kicker" style="color:#0F766E;">Guideline Scope &amp; Issuing Body</div>
+          <p class="sec-p">Systematic review of clinical practice guidelines (CPGs) for neuroprotective care in children (&gt;28 days to &lt;18 years) with acute decreased consciousness from non-traumatic brain injury (encephalopathy, stroke, viral encephalitis). Four CPGs were appraised: Japanese Society of Child Neurology (JSCN 2021; low quality, not recommended), Australian Childhood Stroke Advisory Committee (ACSAC 2018), Canadian Stroke Best Practice (CSBP 2022; high quality), and Association of British Neurologists/British Paediatric Allergy, Immunology and Infection Group (ABN/BPAIIG 2012; high quality).</p>
+        </div><div class="sec-h" style="color:#0F766E;">Key Graded Recommendations</div><div class="rec-list"><div class="rec-card">
+        <div class="rec-num">01</div>
+        <div class="rec-body">
+          <div class="rec-txt">PICU admission (JSCN 2021: NA/NA; ABN and BPAIIG 2012: A/III) — admit moderate-to-severe acute encephalopathy or urgently assess falling consciousness.</div>
+          
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">02</div>
+        <div class="rec-body">
+          <div class="rec-txt">Airway, respiratory, circulation, and electrolyte management (JSCN 2021: NA/NA; ABN and BPAIIG 2012: A/III) — systemic management and correction of electrolyte imbalances.</div>
+          
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">03</div>
+        <div class="rec-body">
+          <div class="rec-txt">Temperature control (JSCN 2021: NA/NA) — no clear evidence for brain hypothermia/normothermia efficacy in acute encephalopathy.</div>
+          
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">04</div>
+        <div class="rec-body">
+          <div class="rec-txt">Anticonvulsants (JSCN 2021: NA/A) — select anticonvulsant by convulsion duration under systemic management.</div>
+          
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">05</div>
+        <div class="rec-body">
+          <div class="rec-txt">EEG — use for diagnosis, unexplained reduced consciousness, or suspected subclinical seizures.</div>
+          <div class="rec-grades"><span class="rec-pill ">JSCN 2021: NA/B; CSBP 2022: Conditional recommendation / Moderate quality; ABN and BPAIIG 2012: B/I</span></div>
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">06</div>
+        <div class="rec-body">
+          <div class="rec-txt">Corticosteroids (JSCN 2021: NA/C1; ABN and BPAIIG 2012: C/III) — recommended for cytokine-storm acute encephalopathy; possible role in herpes simplex virus encephalitis under specialist supervision.</div>
+          
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">07</div>
+        <div class="rec-body">
+          <div class="rec-txt">Immunoglobulin and blood purification (JSCN 2021: NA/NA; ABN and BPAIIG 2012: C/III) — theoretical role in cytokine-storm encephalopathy; intravenous immunoglobulin or pleconaril may be considered in severe enterovirus encephalitis.</div>
+          
+        </div>
+      </div><div class="rec-card">
+        <div class="rec-num">08</div>
+        <div class="rec-body">
+          <div class="rec-txt">ICP monitoring — recommended if elevated ICP is suspected, or considered during decompressive craniectomy.</div>
+          <div class="rec-grades"><span class="rec-pill ">JSCN 2021: NA/NA; ACSAC 2018: Weak Recommendation / IV</span></div>
+        </div>
+      </div></div><div class="insights-split">
+          <div class="changes-box">
+            <div class="card-kicker" style="color:#B07D2B;">Practice Change vs. Prior Guidance</div>
+            <p class="sec-p">First systematic review synthesizing and appraising CPGs for neuroprotective management in pediatric non-TBI (18,202 citations screened; 4 CPGs included). CSBP 2022 (AGREE II: 5.5; AGREE-REX: 61%) and ABN and BPAIIG 2012 (5.3; 51%) rated high quality and recommended without modification. ACSAC 2018 (4.8; 45%) rated moderate quality and recommended with modifications; JSCN 2021 (3.5; 37%) rated low quality and not recommended.</p>
+          </div>
+          <div class="appraisal-card" style="border-left-color:#0F766E;background:#F0FDFA;border-color:#B5E4DC;">
+            <div class="card-kicker" style="color:#0F766E;">Implementation &amp; Clinical Caveats</div>
+            <p class="sec-p">Most recommendations rely on expert consensus or low-quality evidence and lack explicit physiologic targets. Excluding guidelines without formal evidence grading omitted major consensus statements (e.g., American Heart Association statements). Disease-specific therapies were outside review scope, and AGREE II cutoffs lacked universal standards.</p>
+          </div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-guidelines" style="border-left-color:#0F766E;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Evidence-based neuroprotective recommendations for pediatric non-TBI remain scarce and largely non-specific compared with traumatic brain injury or post-resuscitation guidelines. Clinicians should prioritize disease-specific care while individualizing adjunctive neuroprotective interventions.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43224569/" rel="noopener noreferrer">PubMed (PMID 43224569) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1186/s40560-026-00974-4" rel="noopener noreferrer">DOI: 10.1186/s40560-026-00974-4 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13891187/" rel="noopener noreferrer">Full Text (PMC13891187) ↗</a></div><div><strong>Funding:</strong> Canadian Anesthesiologists&#39; Society Career Scientist Award in Anesthesia 2024–2026 (KA) and the Hospital for Sick Children, Perioperative Services Facilitator Grant Program 2025–2026 (KA).</div><div><strong>Conflicts of Interest:</strong> None declared.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article>
+          </section>
+          <section id="sec-track-research" class="track-group sec-break" data-track="Research">
+            <div class="track-banner" style="border-bottom-color:#1E40AF;--tb-col:#1E40AF;">
+              <div class="track-banner-left">
+                <span class="track-banner-accent" style="background:#1E40AF;"></span>
+                <span class="track-banner-title" style="color:#1E40AF;">Research</span>
+              </div>
+              <span class="track-count" style="color:#1E40AF;">6 Articles</span>
+            </div>
+            <article id="art-5" class="pub-article art-research major-art first-in-track" style="--cat-pri:#1E40AF;--cat-soft:#EFF6FF;--cat-border:#BFDBFE;" data-cat="Research" data-search="weekly dihydroartemisinin-piperaquine vs sulfonamide chemoprevention in sickle cell anemia (h-prime) lancet tropical medicine eastern uganda  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#1E40AF;">RESEARCH</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Weekly Dihydroartemisinin-Piperaquine vs Sulfonamide…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#1E40AF;color:#ffffff;">RESEARCH</span>
+          <span class="art-chip" style="border-color:#BFDBFE;color:#1E40AF;background:#EFF6FF;">Tropical Medicine</span>
+          <span class="art-chip">Eastern Uganda</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Weekly Dihydroartemisinin-Piperaquine vs Sulfonamide Chemoprevention in Sickle Cell Anemia (H-PRIME)</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#1E40AF;">Lancet &nbsp;·&nbsp; 2026 Dec 13 &nbsp;·&nbsp; Eastern Uganda &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43181264/" rel="noopener noreferrer">PMID 43181264</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1016/S0140-6736(26)02410-4" rel="noopener noreferrer">DOI: 10.1016/S0140-6736(26)02410-4</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="snap-grid">
+          <div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Specialty</span><span class="snap-val">Tropical Medicine</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Journal</span><span class="snap-val">Lancet</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Region / Scope</span><span class="snap-val">Eastern Uganda</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Published</span><span class="snap-val">2026 Dec 13</span></div>
+          <div class="snap-tile snap-full" style="border-left-color:#1E40AF;"><span class="snap-lbl">Study Design &amp; Population</span><span class="snap-val">H-PRIME is a multicentre, open-label, phase 3, 2×2×2 factorial randomised trial in eastern Uganda. From Jan 16, 2024, to June 18, 2025, 2,352 children aged 1–10 years with laboratory-confirmed sickle cell anaemia were screened and 1,801 randomised (1:1). After six exclusions, 1,795 received weekly oral dihydroartemisinin-piperaquine or monthly sulfadoxine-pyrimethamine (893 [50%] female; 902 [50%] male; median age 5 years [IQR 3–7]). Those co-assigned sulfadoxine-pyrimethamine and co-trimoxazole received co-trimoxazole alone.</span></div>
+        </div><div class="sec-h" style="color:#1E40AF;">Primary Outcomes &amp; Key Findings</div><p class="sec-p">Malaria prevention randomisation stopped early for efficacy at the fourth interim analysis (median follow-up 21 months [IQR 18–24]). Dihydroartemisinin-piperaquine reduced malaria-associated hospital admissions versus sulfadoxine-pyrimethamine (120 vs 260 events; 7 vs 16 per 100 child-years; RR 0.45 [95% CI 0.34–0.60]; p&lt;0.0001). Effects did not vary by hydroxyurea (p=0.89), antibiotic (p=0.47), age (p=0.94), or follow-up time (p=0.77). All-cause admissions also decreased (RR 0.69 [95% CI 0.57–0.83]), while mortality showed no difference (HR 0.64 [95% CI 0.34–1.19]). A 200-child single-site ECG substudy showed no clinically important cardiac safety signal at 12 months (Fridericia-corrected QT change +2 ms [95% CI -3 to 7 ms]; p=0.43).</p><div class="insights-split">
+          <div class="lim-box"><div class="card-kicker" style="color:#B07D2B;">Methodological Limitations</div><p class="sec-p">The trial used an open-label design and stopped malaria randomisation early for efficacy. Cardiac ECG monitoring included only 200 children at one site, and other factorial follow-up remains ongoing.</p></div>
+          <div class="appraisal-card" style="border-left-color:#1E40AF;background:#EFF6FF;border-color:#BFDBFE;"><div class="card-kicker" style="color:#1E40AF;">Clinical Applicability</div><p class="sec-p">In malaria-endemic settings with increasing Plasmodium falciparum antifolate resistance, these results support reviewing malaria chemoprevention policy for children with sickle cell anaemia.</p></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-research" style="border-left-color:#1E40AF;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Weekly dihydroartemisinin-piperaquine reduced malaria-associated and all-cause hospital admissions compared with sulphonamide-based chemoprevention in eastern Uganda, without an identified cardiac safety signal or mortality difference.</div>
+      </div><footer class="art-foot"><div><strong>Reference:</strong> Williams TN, Amorut D, Ongodia P, Connon R, Okalebo CB, et al. Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial. Lancet. 2026 Dec 13. PMID: 43181264. doi:10.1016/S0140-6736(26)02410-4</div><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43181264/" rel="noopener noreferrer">PubMed (PMID 43181264) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1016/S0140-6736(26)02410-4" rel="noopener noreferrer">DOI: 10.1016/S0140-6736(26)02410-4 ↗</a></div><div><strong>Funding:</strong> UK Department of Health and Social Care; UK Foreign, Commonwealth &amp; Development Office; UK Medical Research Council; and the Wellcome Trust (via the Joint Global Health Trials funding scheme).</div><div><strong>Conflicts of Interest:</strong> TNW has acted as a consultant for Pfizer. REW receives research donations from Bristol Myers Squibb, Theravia, and Hemex Health and is a Medical Advisor for OctaPharma, Nova Laboratories, Merck, and Hemex Health. All other authors declare no competing interests.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-6" class="pub-article art-research major-art " style="--cat-pri:#1E40AF;--cat-soft:#EFF6FF;--cat-border:#BFDBFE;" data-cat="Research" data-search="long-term dengue control after city-wide wolbachia deployment nat med pediatric infectious diseases indonesia  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#1E40AF;">RESEARCH</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Long-Term Dengue Control After City-Wide Wolbachia…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#1E40AF;color:#ffffff;">RESEARCH</span>
+          <span class="art-chip" style="border-color:#BFDBFE;color:#1E40AF;background:#EFF6FF;">Pediatric Infectious Diseases</span>
+          <span class="art-chip">Indonesia</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Long-Term Dengue Control After City-Wide Wolbachia Deployment</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#1E40AF;">Nat Med &nbsp;·&nbsp; 2026 Dec 03 &nbsp;·&nbsp; Indonesia &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43132962/" rel="noopener noreferrer">PMID 43132962</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1038/s41591-026-04764-1" rel="noopener noreferrer">DOI: 10.1038/s41591-026-04764-1</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13863477/" rel="noopener noreferrer">PMC13863477</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="snap-grid">
+          <div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Specialty</span><span class="snap-val">Pediatric Infectious Diseases</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Journal</span><span class="snap-val">Nat Med</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Region / Scope</span><span class="snap-val">Indonesia</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Published</span><span class="snap-val">2026 Dec 03</span></div>
+          <div class="snap-tile snap-full" style="border-left-color:#1E40AF;"><span class="snap-lbl">Study Design &amp; Population</span><span class="snap-val">Prospective enhanced surveillance study in Yogyakarta, Indonesia (release completed January 2021; surveillance beginning 2 years post-release up to 5 years post-release), combining routine notifications, clinic-based virological surveillance, spatial analyses, and serology in children aged &lt;10 years (2015 n = 274; 2023–2024 n = 1,821) and clinical surveillance enrollees (January 2023–September 2024).</span></div>
+        </div><div class="sec-h" style="color:#1E40AF;">Primary Outcomes &amp; Key Findings</div><p class="sec-p">Over 5 years after city-wide Wolbachia (wMel) deployment, dengue incidence in Yogyakarta fell by 76% versus untreated Java cities and remained lower than in any equivalent 3-decade prior window. Seroprevalence among children &lt;10 years declined from 72% (2015; n = 274) to 34% (2023–2024; n = 1,821). Virologically confirmed cases in 2024 indicated residual local transmission with co-circulating serotypes; spatial monitoring showed slightly lower local Wolbachia frequency near dengue cases than test-negative enrollees (Wilcoxon rank-sum test).</p><div class="insights-split">
+          <div class="lim-box"><div class="card-kicker" style="color:#B07D2B;">Methodological Limitations</div><p class="sec-p">Suppression did not achieve elimination, with residual local transmission and serotype co-circulation during a global epidemic. Detailed confidence intervals, P-values, and comparator denominators should be reviewed in the full-text report.</p></div>
+          <div class="appraisal-card" style="border-left-color:#1E40AF;background:#EFF6FF;border-color:#BFDBFE;"><div class="card-kicker" style="color:#1E40AF;">Clinical Applicability</div><p class="sec-p">Supports integrating sustained city-wide Wolbachia deployment into pediatric dengue-control programs in hyperendemic settings alongside ongoing vector, virological, and clinical surveillance rather than assuming elimination.</p></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-research" style="border-left-color:#1E40AF;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">City-wide Wolbachia deployment in Yogyakarta was associated with sustained 5-year dengue suppression and lower seroprevalence in children &lt;10 years, though residual transmission persists and warrants ongoing surveillance.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43132962/" rel="noopener noreferrer">PubMed (PMID 43132962) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1038/s41591-026-04764-1" rel="noopener noreferrer">DOI: 10.1038/s41591-026-04764-1 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13863477/" rel="noopener noreferrer">Full Text (PMC13863477) ↗</a></div><div><strong>Funding:</strong> National Health and Medical Research Council of Australia (grant number 1173928 to C.P.S.); Wolbachia releases and monitoring funded by the Tahija Foundation.</div><div><strong>Conflicts of Interest:</strong> The authors declare no competing interests.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-7" class="pub-article art-research major-art " style="--cat-pri:#1E40AF;--cat-soft:#EFF6FF;--cat-border:#BFDBFE;" data-cat="Research" data-search="salivary c-reactive protein for diagnosing neonatal sepsis j microbiol immunol infect neonatology egypt, india, iran, and taiwan  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#1E40AF;">RESEARCH</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Salivary C-Reactive Protein for Diagnosing Neonatal…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#1E40AF;color:#ffffff;">RESEARCH</span>
+          <span class="art-chip" style="border-color:#BFDBFE;color:#1E40AF;background:#EFF6FF;">Neonatology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Salivary C-Reactive Protein for Diagnosing Neonatal Sepsis</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#1E40AF;">J Microbiol Immunol Infect &nbsp;·&nbsp; 2026 Dec 14 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43212195/" rel="noopener noreferrer">PMID 43212195</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1016/j.jmii.2026.11.008" rel="noopener noreferrer">DOI: 10.1016/j.jmii.2026.11.008</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#1E40AF;"><span class="scope-lbl" style="color:#1E40AF;">Scope &amp; Setting</span><span class="scope-val">Egypt, India, Iran, and Taiwan</span></div>
+          </div>
+      <div class="snap-grid">
+          <div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Specialty</span><span class="snap-val">Neonatology</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Journal</span><span class="snap-val">J Microbiol Immunol Infect</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Published</span><span class="snap-val">2026 Dec 14</span></div>
+          <div class="snap-tile snap-full" style="border-left-color:#1E40AF;"><span class="snap-lbl">Study Design &amp; Population</span><span class="snap-val">PRISMA 2020 and Cochrane systematic review and bivariate random-effects meta-analysis (PROSPERO CRD42024611144; MEDLINE, Embase, and CENTRAL searched through April 19, 2026) of 10 studies (741 neonates; 408 septic, 333 controls) from Egypt (4), India (4), Iran (1), and Taiwan (1), with 5 studies pooled.</span></div>
+        </div><div class="sec-h" style="color:#1E40AF;">Primary Outcomes &amp; Key Findings</div><p class="sec-p">Pooled sensitivity was 0.85 (95% CI 0.76–0.90) and specificity was 0.87 (95% CI 0.77–0.93) across cut-offs (as reported in source) from 2.6 ng/L to 14.8 mg/L (diagnostic odds ratio heterogeneity: Cochran&#39;s Q = 6.73, I² = 40.6%, 95% CI 0.0–78.1%; moderate GRADE certainty). Leave-one-out sensitivity ranged from 0.810 to 0.879 and specificity from 0.834 to 0.909. Non-pooled blood-culture-referenced cohorts reported lower sensitivity (0.45–0.75), and Tosson et al. found no significant salivary CRP difference between cases and controls (r = 0.074).</p><div class="insights-split">
+          <div class="lim-box"><div class="card-kicker" style="color:#B07D2B;">Methodological Limitations</div><p class="sec-p">Small individual cohorts (23–136 neonates), five studies with high patient-selection bias on QUADAS-2, no reported blinding of index-test readers, incorporation bias from serum CRP in reference standards, and unstratified early- versus late-onset sepsis.</p></div>
+          <div class="appraisal-card" style="border-left-color:#1E40AF;background:#EFF6FF;border-color:#BFDBFE;"><div class="card-kicker" style="color:#1E40AF;">Clinical Applicability</div><p class="sec-p">Evidence remains preliminary for neonatal practice; salivary CRP cannot yet replace blood culture or guide antibiotic decisions without standardized assays, cut-offs, and reference standards.</p></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-research" style="border-left-color:#1E40AF;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Salivary CRP shows moderate pooled diagnostic accuracy for suspected neonatal sepsis, but wide cut-off variability, incorporation bias, and lack of blinding preclude immediate clinical adoption.</div>
+      </div><footer class="art-foot"><div><strong>Reference:</strong> Gutmacher E, Sárai BZ, Szalai EÁ, Kerémi B, Szentes B, et al. Salivary c-reactive protein as a diagnostic marker for neonatal sepsis: a systematic review and meta-analysis. J Microbiol Immunol Infect. 2026 Dec 14. PMID: 43212195. doi:10.1016/j.jmii.2026.11.008</div><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43212195/" rel="noopener noreferrer">PubMed (PMID 43212195) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1016/j.jmii.2026.11.008" rel="noopener noreferrer">DOI: 10.1016/j.jmii.2026.11.008 ↗</a></div><div><strong>Funding:</strong> Open access funding provided by Semmelweis University; supported by the Ministry of Innovation and Technology of Hungary from the National Research, Development and Innovation Fund (TKP2021-EGA-23); funders had no role in study design, data collection, analysis, interpretation, or manuscript preparation.</div><div><strong>Conflicts of Interest:</strong> Authors declare no commercial or financial relationships constituting a potential conflict of interest.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-8" class="pub-article art-research major-art " style="--cat-pri:#1E40AF;--cat-soft:#EFF6FF;--cat-border:#BFDBFE;" data-cat="Research" data-search="clinical features for diagnosing radiographically confirmed childhood pneumonia int j infect dis pediatric infectious diseases global (hics and lmics)  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#1E40AF;">RESEARCH</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Clinical Features for Diagnosing Radiographically…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#1E40AF;color:#ffffff;">RESEARCH</span>
+          <span class="art-chip" style="border-color:#BFDBFE;color:#1E40AF;background:#EFF6FF;">Pediatric Infectious Diseases</span>
+          <span class="art-chip">Global (HICs and LMICs)</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Clinical Features for Diagnosing Radiographically Confirmed Childhood Pneumonia</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#1E40AF;">Int J Infect Dis &nbsp;·&nbsp; 2026 Dec 13 &nbsp;·&nbsp; Global (HICs and LMICs) &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43181313/" rel="noopener noreferrer">PMID 43181313</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1016/j.ijid.2026.109330" rel="noopener noreferrer">DOI: 10.1016/j.ijid.2026.109330</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="snap-grid">
+          <div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Specialty</span><span class="snap-val">Pediatric Infectious Diseases</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Journal</span><span class="snap-val">Int J Infect Dis</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Region / Scope</span><span class="snap-val">Global (HICs and LMICs)</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Published</span><span class="snap-val">2026 Dec 13</span></div>
+          <div class="snap-tile snap-full" style="border-left-color:#1E40AF;"><span class="snap-lbl">Study Design &amp; Population</span><span class="snap-val">PRISMA-DTA systematic review and meta-analysis (PROSPERO CRD420251179854; searches through October 31, 2026) of 51 prospective cohort studies (54 reports; n = 36,604 children under 18 years; 23.3% radiographic pneumonia), comprising 28 high-income country (HIC) studies (n = 22,021), 22 low- and middle-income country (LMIC) studies (n = 14,326), and one multi-country study (n = 257).</span></div>
+        </div><div class="sec-h" style="color:#1E40AF;">Primary Outcomes &amp; Key Findings</div><p class="sec-p">Fever (sensitivity 0.89, 95% CI 0.81–0.93; specificity 0.22, 0.15–0.31; PLR 1.13, 1.07–1.19) and cough (sensitivity 0.86, 0.73–0.94; specificity 0.24, 0.12–0.44; PLR 1.14, 1.01–1.29) had limited rule-in accuracy. In LMICs, WHO age-specific tachypnoea yielded PLR 2.02 (1.09–3.75), fixed respiratory rates &gt;40 and &gt;50 breaths/min had pooled PLRs 2.51 (1.58–4.01) and 2.39 (1.50–3.82), and chest indrawing had PLR 2.50 (1.27–4.92). In HICs, SpO2 &lt;=94% was strongest (PLR 3.28, 2.43–4.43), whereas WHO tachypnoea (PLR 0.91, 0.39–2.13) and chest indrawing (PLR 1.01, 0.72–1.42) showed no clear association. Pooled WHO criteria (5 studies, n = 4,591) gave PLR 1.35 (1.12–1.63) and NLR 0.68 (0.55–0.84); multivariable models showed development AUCs 0.67–0.83 but inconsistent external validation.</p><div class="insights-split">
+          <div class="lim-box"><div class="card-kicker" style="color:#B07D2B;">Methodological Limitations</div><p class="sec-p">Between-study heterogeneity, chest radiograph reference-standard limitations, incomplete WHO age-category alignment, sparse covariate reporting, and 12/51 studies (23.5%) at high risk of bias.</p></div>
+          <div class="appraisal-card" style="border-left-color:#1E40AF;background:#EFF6FF;border-color:#BFDBFE;"><div class="card-kicker" style="color:#1E40AF;">Clinical Applicability</div><p class="sec-p">Accuracy varies by setting and age, so single symptoms or WHO criteria alone cannot reliably confirm or exclude radiographic pneumonia across all contexts.</p></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-research" style="border-left-color:#1E40AF;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Individual clinical features and pooled WHO criteria have limited overall diagnostic accuracy for radiographic pneumonia. Context-specific thresholds and externally validated multivariable tools are needed to refine assessment.</div>
+      </div><footer class="art-foot"><div><strong>Reference:</strong> Zhou Q, Li Q, Feng X, Zhang X, Luo Z, et al. Diagnostic accuracy of clinical features for radiographically confirmed childhood pneumonia: a systematic review and meta-analysis. Int J Infect Dis. 2026 Dec 13. PMID: 43181313. doi:10.1016/j.ijid.2026.109330</div><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43181313/" rel="noopener noreferrer">PubMed (PMID 43181313) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1016/j.ijid.2026.109330" rel="noopener noreferrer">DOI: 10.1016/j.ijid.2026.109330 ↗</a></div><div><strong>Funding:</strong> National Natural Science Foundation of China (82608474 and 82502606); Postdoctoral Science Foundation (GZC20251398, 2025M772093 and 2024CQBSHTB2010); Chongqing Medical Youth Top-notch Talent Program (YXQN2025037); Chongqing Municipality Joint Science and Health Major Medical Research Project (2025DBXM008).</div><div><strong>Conflicts of Interest:</strong> The authors have no competing interests to declare.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-9" class="pub-article art-research major-art " style="--cat-pri:#1E40AF;--cat-soft:#EFF6FF;--cat-border:#BFDBFE;" data-cat="Research" data-search="high-dose erythropoietin plus hypothermia in neonatal hypoxic-ischemic encephalopathy neurol int neonatology global (australia, china, iran, new zealand, singapore, taiwan, thailand, usa)  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#1E40AF;">RESEARCH</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: High-Dose Erythropoietin Plus Hypothermia in Neonatal…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#1E40AF;color:#ffffff;">RESEARCH</span>
+          <span class="art-chip" style="border-color:#BFDBFE;color:#1E40AF;background:#EFF6FF;">Neonatology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">High-Dose Erythropoietin Plus Hypothermia in Neonatal Hypoxic-Ischemic Encephalopathy</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#1E40AF;">Neurol Int &nbsp;·&nbsp; 2026 Dec 19 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43239175/" rel="noopener noreferrer">PMID 43239175</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.3390/neurolint18120249" rel="noopener noreferrer">DOI: 10.3390/neurolint18120249</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13908679/" rel="noopener noreferrer">PMC13908679</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#1E40AF;"><span class="scope-lbl" style="color:#1E40AF;">Scope &amp; Setting</span><span class="scope-val">Global (Australia, China, Iran, New Zealand, Singapore, Taiwan, Thailand, USA)</span></div>
+          </div>
+      <div class="snap-grid">
+          <div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Specialty</span><span class="snap-val">Neonatology</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Journal</span><span class="snap-val">Neurol Int</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Published</span><span class="snap-val">2026 Dec 19</span></div>
+          <div class="snap-tile snap-full" style="border-left-color:#1E40AF;"><span class="snap-lbl">Study Design &amp; Population</span><span class="snap-val">PRISMA-guided systematic review and random-effects meta-analysis (PROSPERO CRD420261546355; searches through October 2026) of seven comparative studies (1,088 infants; five randomized trials, two nonrandomized comparisons; six pooled) evaluating erythropoietin (&gt;=1,000 IU/kg/dose) plus therapeutic hypothermia versus hypothermia with placebo or no erythropoietin in term and near-term neonates with hypoxic-ischemic encephalopathy.</span></div>
+        </div><div class="sec-h" style="color:#1E40AF;">Primary Outcomes &amp; Key Findings</div><p class="sec-p">All-cause mortality (n=980) showed no significant difference (RR 0.82, 95% CI 0.27-2.51, p=0.670, I2=55.9%; four randomized trials RR 1.14, 95% CI 0.54-2.37, p=0.620, I2=41.2%; TSA accrued 5.9% of DARIS, 980/16,639). Pooled estimates were similarly null for death or moderate-to-severe neurodevelopmental impairment (RR 1.07, 95% CI 0.63-1.81), cerebral palsy (RR 1.15, 95% CI 0.80-1.66), GMFCS &gt;=2 (RR 1.00, 95% CI 0.61-1.66), Bayley-III cognitive (mean difference -0.13, 95% CI -6.01 to 5.75), language (mean difference 0.76, 95% CI -9.66 to 11.17), and motor scores (mean difference 0.55, 95% CI -4.50 to 5.60), any MRI brain injury (RR 0.95, 95% CI 0.64-1.42), and serious adverse events (RR 1.05, 95% CI 0.56-1.96), though HEAL reported higher unadjusted serious events (137/257 [53.3%] vs 106/243 [43.6%]; RR 1.22, 95% CI 1.02-1.47).</p><div class="insights-split">
+          <div class="lim-box"><div class="card-kicker" style="color:#B07D2B;">Methodological Limitations</div><p class="sec-p">Seven included studies (six pooled; four randomized mortality trials), substantial heterogeneity in global MRI score (I2=89.1%) and language score (I2=53.7%), residual confounding in nonrandomized cohorts, Doi plot asymmetry (LFK -2.70), underpowered TSA (6.9% of RCT DARIS, 892/12,839), and heterogeneous follow-up windows, injury definitions, and safety reporting.</p></div>
+          <div class="appraisal-card" style="border-left-color:#1E40AF;background:#EFF6FF;border-color:#BFDBFE;"><div class="card-kicker" style="color:#1E40AF;">Clinical Applicability</div><p class="sec-p">Supports maintaining standard therapeutic hypothermia alone rather than routine off-label adjunctive erythropoietin.</p></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-research" style="border-left-color:#1E40AF;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">High-dose erythropoietin added to therapeutic hypothermia has not demonstrated survival, neurodevelopmental, or neuroimaging benefit in neonatal hypoxic-ischemic encephalopathy. Routine adjunctive use is not supported.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43239175/" rel="noopener noreferrer">PubMed (PMID 43239175) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.3390/neurolint18120249" rel="noopener noreferrer">DOI: 10.3390/neurolint18120249 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13908679/" rel="noopener noreferrer">Full Text (PMC13908679) ↗</a></div><div><strong>Funding:</strong> This research received no external funding.</div><div><strong>Conflicts of Interest:</strong> The authors declare no conflicts of interest.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-10" class="pub-article art-research major-art " style="--cat-pri:#1E40AF;--cat-soft:#EFF6FF;--cat-border:#BFDBFE;" data-cat="Research" data-search="rituximab in pediatric frequently relapsing or steroid-dependent nephrotic syndrome front pediatr pediatric nephrology china, india, italy, japan, and france  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#1E40AF;">RESEARCH</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Rituximab in Pediatric Frequently Relapsing or…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#1E40AF;color:#ffffff;">RESEARCH</span>
+          <span class="art-chip" style="border-color:#BFDBFE;color:#1E40AF;background:#EFF6FF;">Pediatric Nephrology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Rituximab in Pediatric Frequently Relapsing or Steroid-Dependent Nephrotic Syndrome</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#1E40AF;">Front Pediatr &nbsp;·&nbsp; 2026 12 15 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43255690/" rel="noopener noreferrer">PMID 43255690</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.3389/fped.2026.1934326" rel="noopener noreferrer">DOI: 10.3389/fped.2026.1934326</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13917610/" rel="noopener noreferrer">PMC13917610</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#1E40AF;"><span class="scope-lbl" style="color:#1E40AF;">Scope &amp; Setting</span><span class="scope-val">China, India, Italy, Japan, and France</span></div>
+          </div>
+      <div class="snap-grid">
+          <div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Specialty</span><span class="snap-val">Pediatric Nephrology</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Journal</span><span class="snap-val">Front Pediatr</span></div><div class="snap-tile" style="border-top-color:#1E40AF;"><span class="snap-lbl">Published</span><span class="snap-val">2026 12 15</span></div>
+          <div class="snap-tile snap-full" style="border-left-color:#1E40AF;"><span class="snap-lbl">Study Design &amp; Population</span><span class="snap-val">PRISMA-aligned systematic review and random-effects meta-analysis (PROSPERO CRD420261424294; search cutoff June 12, 2026) of 10 RCTs in children with nephrotic syndrome—predominantly frequently relapsing or steroid-dependent—across China, India, Italy, Japan, and France.</span></div>
+        </div><div class="sec-h" style="color:#1E40AF;">Primary Outcomes &amp; Key Findings</div><p class="sec-p">Rituximab improved 12-month relapse-free survival (5 RCTs; 136 vs 136; OR 4.89, 95% CI 1.45–16.42, P = 0.01, I² = 66%; active drug OR 2.49, 95% CI 0.88–7.06, P = 0.09, 97 vs 97; placebo OR 26.88, 95% CI 2.91–247.96, P = 0.004, I² = 44%, 39 vs 39; subgroup P = 0.06; Egger beta1 = 3.58, P = 0.09) and 6-month relapse-free survival (4 RCTs; 139 vs 140; OR 15.26, 95% CI 2.83–82.34, P = 0.002, I² = 70%; excluding He et al. I² = 0%, P = 0.53; Egger P = 0.006, non-significant after trim-and-fill), both with very low GRADE certainty. Steroid-sparing data were unpooled and inconsistent (Mathew et al.: 0.11 mg/kg/day and 55% relapse-free survival in both groups). Serious adverse events showed no clear overall increase (Iijima et al.: 42% vs 25%, P = 0.36); infusion reactions were mostly mild.</p><div class="insights-split">
+          <div class="lim-box"><div class="card-kicker" style="color:#B07D2B;">Methodological Limitations</div><p class="sec-p">All trials had some concerns or high risk of bias; SAE definitions and reporting varied; English-only search and &lt;10 trials per pooled outcome limited bias testing; long-term safety and generalizability remain uncertain.</p></div>
+          <div class="appraisal-card" style="border-left-color:#1E40AF;background:#EFF6FF;border-color:#BFDBFE;"><div class="card-kicker" style="color:#1E40AF;">Clinical Applicability</div><p class="sec-p">Supports cautious, phenotype-targeted use mainly in frequently relapsing or steroid-dependent pediatric nephrotic syndrome with infusion and immune monitoring; evidence for newly diagnosed or steroid-resistant disease remains limited.</p></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-research" style="border-left-color:#1E40AF;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Very low-certainty evidence suggests rituximab may support short-term relapse prevention in pediatric frequently relapsing or steroid-dependent nephrotic syndrome, while steroid sparing and comparative or long-term safety remain uncertain.</div>
+      </div><footer class="art-foot"><div><strong>Reference:</strong> Sun Y, Liu H. Rituximab for pediatric frequently relapsing or steroid-dependent nephrotic syndrome: systematic review and meta-analysis of efficacy and safety. Front Pediatr. 2026 12 15. PMID: 43255690. doi:10.3389/fped.2026.1934326</div><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43255690/" rel="noopener noreferrer">PubMed (PMID 43255690) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.3389/fped.2026.1934326" rel="noopener noreferrer">DOI: 10.3389/fped.2026.1934326 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13917610/" rel="noopener noreferrer">Full Text (PMC13917610) ↗</a></div><div><strong>Funding:</strong> No financial support was received for this work and/or its publication.</div><div><strong>Conflicts of Interest:</strong> No commercial or financial relationships that could be construed as a potential conflict of interest.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article>
+          </section>
+          <section id="sec-track-quick" class="track-group sec-break" data-track="Quick">
+            <div class="track-banner" style="border-bottom-color:#6D28D9;--tb-col:#6D28D9;">
+              <div class="track-banner-left">
+                <span class="track-banner-accent" style="background:#6D28D9;"></span>
+                <span class="track-banner-title" style="color:#6D28D9;">Quick Read</span>
+              </div>
+              <span class="track-count" style="color:#6D28D9;">7 Articles</span>
+            </div>
+            <article id="art-11" class="pub-article art-quick quick-art first-in-track" style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="antibiotics for suspected early-onset sepsis in preterm infants: the nano trial j pediatr neonatology   ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Antibiotics for Suspected Early-Onset Sepsis in…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Neonatology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Antibiotics for Suspected Early-Onset Sepsis in Preterm Infants: The NANO Trial</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">J Pediatr &nbsp;·&nbsp; 2026 Dec 03 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43132185/" rel="noopener noreferrer">PMID 43132185</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1016/j.jpeds.2026.115421" rel="noopener noreferrer">DOI: 10.1016/j.jpeds.2026.115421</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">In 359 clinically stable infants born at 23 to 30 weeks&#39; gestation and at intermediate EOS risk (1.7% culture-confirmed), empiric antibiotics for up to 72 hours did not significantly reduce composite NEC, LOS, or death versus placebo.</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">Composite: 18.4% (196 infants) vs 23.9% (163 infants) (adjusted RR 0.75, 95% CI 0.50–1.12, P = .16); stopped at 45% enrollment.</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Early termination at 45% enrollment leaves the trial underpowered to confirm or exclude clinically important benefits or harms of empiric 72-hour antibiotics in stable preterm infants at intermediate EOS risk.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43132185/" rel="noopener noreferrer">PubMed (PMID 43132185) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1016/j.jpeds.2026.115421" rel="noopener noreferrer">DOI: 10.1016/j.jpeds.2026.115421 ↗</a></div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-12" class="pub-article art-quick quick-art " style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="household air pollution, childhood asthma, and wheeze: meta-analysis jama pediatr pediatric pulmonology global (30 countries; most frequently china, us, sweden, canada, and united kingdom)  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Household Air Pollution, Childhood Asthma, and…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Pediatric Pulmonology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Household Air Pollution, Childhood Asthma, and Wheeze: Meta-Analysis</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">JAMA Pediatr &nbsp;·&nbsp; 2026 Dec 28 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43245239/" rel="noopener noreferrer">PMID 43245239</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1001/jamapediatrics.2026.6264" rel="noopener noreferrer">DOI: 10.1001/jamapediatrics.2026.6264</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#6D28D9;"><span class="scope-lbl" style="color:#6D28D9;">Scope &amp; Setting</span><span class="scope-val">Global (30 countries; most frequently China, US, Sweden, Canada, and United Kingdom)</span></div>
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">Across 287 observational studies involving 4,382,237 children aged 0 to 18 years in 30 countries, indoor exposures to dampness and mold (DM), secondhand smoke (SHS), volatile organic compounds (VOCs), and cockroach allergens were associated with higher risks of physician-diagnosed childhood asthma and wheeze.</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">Dampness and mold: asthma pOR 1.38 (95% CI, 1.32–1.45), wheeze pOR 1.55 (95% CI, 1.47–1.63); prenatal DM exposure for asthma: pOR 1.53 (95% CI, 1.23–1.89).</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Associations were stronger in low- and middle-income regions, with prenatal exposure acting as a key window for DM and SHS; boys and school-aged children showed greater asthma susceptibility to DM and VOCs.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43245239/" rel="noopener noreferrer">PubMed (PMID 43245239) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1001/jamapediatrics.2026.6264" rel="noopener noreferrer">DOI: 10.1001/jamapediatrics.2026.6264 ↗</a></div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-13" class="pub-article art-quick quick-art " style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="intranasal dexmedetomidine vs oral chloral hydrate for pediatric lumbar puncture sedation clin pediatr (phila) pediatric emergency medicine   ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Intranasal Dexmedetomidine vs Oral Chloral Hydrate…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Pediatric Emergency Medicine</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Intranasal Dexmedetomidine vs Oral Chloral Hydrate for Pediatric Lumbar Puncture Sedation</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">Clin Pediatr (Phila) &nbsp;·&nbsp; 2026 Dec 23 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43230970/" rel="noopener noreferrer">PMID 43230970</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1177/00099228261519141" rel="noopener noreferrer">DOI: 10.1177/00099228261519141</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">In 70 children undergoing lumbar puncture, intranasal dexmedetomidine (2 µg/kg) was compared with oral 10% chloral hydrate (50 mg/kg) (1:1).</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">Higher sedation success (P = .016), Ramsay Sedation Scale (P = .015), lower FLACC pain (P = .033), and lower ΔMAP rate of change (P = .046).</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Abstract-only evidence reports favorable sedation and pain signals for intranasal dexmedetomidine, but safety remains unverified without adverse-event counts, sedation-depth results, effect sizes, or blinding details.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43230970/" rel="noopener noreferrer">PubMed (PMID 43230970) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1177/00099228261519141" rel="noopener noreferrer">DOI: 10.1177/00099228261519141 ↗</a></div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-14" class="pub-article art-quick quick-art " style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="shotblocker® for needle-related pain, fear, and anxiety in children and neonates j pain res pediatric emergency medicine global (primarily turkey among included rcts; authors in china and usa)  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: ShotBlocker® for Needle-Related Pain, Fear, and…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Pediatric Emergency Medicine</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">ShotBlocker® for Needle-Related Pain, Fear, and Anxiety in Children and Neonates</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">J Pain Res &nbsp;·&nbsp; 2026 12 12 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43202067/" rel="noopener noreferrer">PMID 43202067</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.2147/JPR.S628819" rel="noopener noreferrer">DOI: 10.2147/JPR.S628819</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13876262/" rel="noopener noreferrer">PMC13876262</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#6D28D9;"><span class="scope-lbl" style="color:#6D28D9;">Scope &amp; Setting</span><span class="scope-val">Global (primarily Turkey among included RCTs; authors in China and USA)</span></div>
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">In 25 randomized trials (24 meta-analyzed), ShotBlocker® was associated with lower procedural and post-procedural pain and fear than control, but no clear advantage over Buzzy or effect on anxiety.</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">During-procedure pain: g = -1.00 (95% CI -1.88 to -0.12, I² = 96.53%, prediction interval -4.16 to 2.17); post-procedure pain: g = -1.68 (95% CI -2.96 to -0.41, I² = 98.83%).</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Any potential benefit remains uncertain due to very low GRADE certainty, high risk of bias, wide prediction intervals crossing null, and possible small-study effects.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43202067/" rel="noopener noreferrer">PubMed (PMID 43202067) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.2147/JPR.S628819" rel="noopener noreferrer">DOI: 10.2147/JPR.S628819 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13876262/" rel="noopener noreferrer">Full Text (PMC13876262) ↗</a></div><div><strong>Funding:</strong> No funding was obtained for this study.</div><div><strong>Conflicts of Interest:</strong> No known competing financial interests or personal relationships.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-15" class="pub-article art-quick quick-art " style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="iron preparations and adjunctive regimens for pediatric iron-deficiency anemia front nutr pediatric hematology global  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Iron Preparations and Adjunctive Regimens for…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Pediatric Hematology</span>
+          <span class="art-chip">Global</span>
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Iron Preparations and Adjunctive Regimens for Pediatric Iron-Deficiency Anemia</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">Front Nutr &nbsp;·&nbsp; 2026 12 11 &nbsp;·&nbsp; Global &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43246714/" rel="noopener noreferrer">PMID 43246714</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.3389/fnut.2026.2005939" rel="noopener noreferrer">DOI: 10.3389/fnut.2026.2005939</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13911731/" rel="noopener noreferrer">PMC13911731</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">In a network meta-analysis of 27 RCTs (3,387 children, 21 regimens) for pediatric iron-deficiency anemia, no iron formulation showed clear superiority across both efficacy and safety versus oral ferrous sulfate.</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">Hb vs ferrous sulfate: ferrous ascorbate MD 0.82 g/dL (95% CI -0.10 to 1.73, low certainty); iron sorbitol MD 2.51 g/dL (1.28 to 3.74, very low); iron polymaltose MD -0.62 g/dL (-1.00 to -0.25, very low).</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Oral ferrous sulfate remains a reasonable first-line reference; apparent advantages of alternative iron salts or adjuncts rest on low-to-very-low certainty evidence and lost significance after excluding high-risk trials.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43246714/" rel="noopener noreferrer">PubMed (PMID 43246714) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.3389/fnut.2026.2005939" rel="noopener noreferrer">DOI: 10.3389/fnut.2026.2005939 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13911731/" rel="noopener noreferrer">Full Text (PMC13911731) ↗</a></div><div><strong>Funding:</strong> No financial support was received for this work and/or its publication.</div><div><strong>Conflicts of Interest:</strong> No commercial or financial relationships that could be construed as a potential conflict of interest.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-16" class="pub-article art-quick quick-art " style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="aluminum foil reflector–assisted phototherapy for neonatal hyperbilirubinemia front pediatr neonatology philippines, indonesia, and india  ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: Aluminum Foil Reflector–Assisted Phototherapy for…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Neonatology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">Aluminum Foil Reflector–Assisted Phototherapy for Neonatal Hyperbilirubinemia</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">Front Pediatr &nbsp;·&nbsp; 2026 12 11 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43248138/" rel="noopener noreferrer">PMID 43248138</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.3389/fped.2026.1960844" rel="noopener noreferrer">DOI: 10.3389/fped.2026.1960844</a> &nbsp;·&nbsp; <a class="meta-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13913224/" rel="noopener noreferrer">PMC13913224</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      <div class="art-scope-banner" style="border-left-color:#6D28D9;"><span class="scope-lbl" style="color:#6D28D9;">Scope &amp; Setting</span><span class="scope-val">Philippines, Indonesia, and India</span></div>
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">In a meta-analysis of 3 randomized studies in term neonates with hyperbilirubinemia, aluminium foil reflector-assisted phototherapy lowered 24-hour serum bilirubin versus standard phototherapy alone, but Grading of Recommendations Assessment, Development and Evaluation (GRADE) certainty is very low.</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">Mean difference -20.71 µmol/L (95% CI, -40.45 to -0.96; I² = 88.1%; Q = 16.86, p &lt; 0.001).</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">Phototherapy duration reporting was insufficient for pooling, safety data were sparse (no significant adverse-event increase in the latest trial), and evidence remains insufficient for routine clinical implementation.</div>
+      </div><footer class="art-foot"><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43248138/" rel="noopener noreferrer">PubMed (PMID 43248138) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.3389/fped.2026.1960844" rel="noopener noreferrer">DOI: 10.3389/fped.2026.1960844 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13913224/" rel="noopener noreferrer">Full Text (PMC13913224) ↗</a></div><div><strong>Funding:</strong> The author(s) declared that financial support was not received for this work and/or its publication.</div><div><strong>Conflicts of Interest:</strong> The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article><article id="art-17" class="pub-article art-quick quick-art " style="--cat-pri:#6D28D9;--cat-soft:#FAF8FF;--cat-border:#DDD6FE;" data-cat="Quick" data-search="2026 expert consensus on acth for pediatric idiopathic nephrotic syndrome world j pediatr pediatric nephrology   ">
+      <table class="art-flow-table" role="presentation">
+        <thead class="art-cont-thead">
+          <tr><td class="art-cont-cell"><div class="art-cont-bar"><span class="art-cont-sec" style="color:#6D28D9;">QUICK READ</span><span class="art-cont-sep">·</span><span class="art-cont-ttl">Continued: 2026 Expert Consensus on ACTH for Pediatric…</span></div></td></tr>
+        </thead>
+        <tbody><tr><td class="art-flow-body">
+          <div class="art-page1-hdr">
+      <div class="art-head-row">
+        <div class="art-tags-left">
+          <span class="art-sec-pill" style="background:#6D28D9;color:#ffffff;">QUICK READ</span>
+          <span class="art-chip" style="border-color:#DDD6FE;color:#6D28D9;background:#FAF8FF;">Pediatric Nephrology</span>
+          
+        </div>
+        <div class="art-tags-right"></div>
+      </div>
+      <h2 class="art-title">2026 Expert Consensus on ACTH for Pediatric Idiopathic Nephrotic Syndrome</h2>
+      
+      <div class="art-meta-strip" style="border-left-color:#6D28D9;">World J Pediatr &nbsp;·&nbsp; 2026 Dec 08 &nbsp;·&nbsp; <a class="meta-link" href="https://pubmed.ncbi.nlm.nih.gov/43153175/" rel="noopener noreferrer">PMID 43153175</a> &nbsp;·&nbsp; <a class="meta-link" href="https://doi.org/10.1007/s12519-026-01117-3" rel="noopener noreferrer">DOI: 10.1007/s12519-026-01117-3</a> &nbsp;·&nbsp; <span class="meta-read-time">~1 min read</span></div>
+      
+          </div>
+      <div class="quick-split ">
+          <div class="quick-sig-col"><div class="card-kicker" style="color:#6D28D9;">Clinical Signal</div><p class="sec-p">A 2026 expert consensus recommends adrenocorticotropic hormone (ACTH) as adjunctive therapy for pediatric frequently relapsing or steroid-dependent idiopathic nephrotic syndrome.</p></div>
+          <div class="quick-kpi-box"><div class="card-kicker" style="color:#B07D2B;">Key Metric</div><div class="quick-kpi-val">42 experts; &gt;75% modified Delphi consensus across 6 databases searched to June 1, 2026 (no pooled effect size or total sample size reported).</div></div>
+        </div>
+      
+      <div class="art-closing-bundle"><div class="takeaway-box tk-quick" style="border-left-color:#6D28D9;">
+        <div class="tk-hdr" style="color:#B07D2B;">Clinical Bottom Line</div>
+        <div class="tk-body">ACTH may facilitate glucocorticoid tapering and HPA-axis recovery via individualized regimens; combination therapy has been shown to reduce relapse rates and cumulative steroid dose, but limited evidence strength, missing large-scale RCTs, and lack of long-term safety data restrict confidence.</div>
+      </div><footer class="art-foot"><div><strong>Reference:</strong> Xie Y, Sun SZ, Bao Y, Ding J, Yan WL, et al. Expert consensus on the use of adrenocorticotropic hormone in the treatment of idiopathic nephrotic syndrome in children (2026 edition). World J Pediatr. 2026 Dec 08. PMID: 43153175. doi:10.1007/s12519-026-01117-3</div><div><strong>Primary Source:</strong> <a class="src-link" href="https://pubmed.ncbi.nlm.nih.gov/43153175/" rel="noopener noreferrer">PubMed (PMID 43153175) ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://doi.org/10.1007/s12519-026-01117-3" rel="noopener noreferrer">DOI: 10.1007/s12519-026-01117-3 ↗</a> &nbsp;·&nbsp; <a class="src-link" href="https://link.springer.com/article/10.1007/s12519-026-01117-3#Fun" rel="noopener noreferrer">Primary Source ↗</a></div></footer></div>
+        </td></tr></tbody>
+      </table>
+    </article>
+          </section>
+  </main>
+  
+      <section class="last-page">
+        
+        <div class="lp-upper">
+          <div class="lp-closing-box">
+            <div class="lp-closing-h">About ideamile</div>
+            <p class="sec-p">ideamile is an independent, physician-led editorial initiative publishing Pediatric Literature Bulletin for educational awareness, with no commercial sponsorship or pharmaceutical endorsement.</p>
+          </div>
+        </div>
+
+        <div class="lp-footer-stack">
+          <div class="lp-colophon">
+            <div class="sec-banner" style="font-size:11px;margin-bottom:8px;">Editorial Information &amp; Transparency</div>
+            
+      <div class="lp-team-box">
+        <div class="lp-eic-row"><strong>Editor-in-Chief:</strong> Dr. Mohammed Ali Ahmed Mohammed — MD, Pediatrics</div>
+        
+        
+      </div>
+            <div class="colophon-grid">
+              <div class="col-item"><strong>Publisher:</strong> ideamile — Creativity &amp; Development House</div><div class="col-item"><strong>Contact:</strong> ideamile.office@gmail.com</div><div class="col-item"><strong>Search Sources:</strong> PubMed / MEDLINE, major pediatric and general medical journals, specialty society guidelines, and regulatory safety notices (FDA, EMA, WHO, SFDA).</div><div class="col-item"><strong>Selection Methodology:</strong> Structured surveillance, deterministic clinical pre-ranking, and physician-led triage prioritizing practice-changing RCTs, guidelines, and safety alerts.</div><div class="col-item"><strong>Verification Process:</strong> Two-stage independent review: zero-exaggeration drafting anchored to primary text and tables, followed by adversarial numeric and epistemic checks under physician oversight.</div><div class="col-item"><strong>AI-Assisted Production:</strong> AI tools assist with literature screening, structured extraction, and formatting under full physician supervision. Editorial claims are cross-checked against cited sources prior to publication.</div><div class="col-item"><strong>COI &amp; Funding:</strong> Independent physician-led initiative with no commercial, pharmaceutical, or industry sponsorship.</div><div class="col-item"><strong>Corrections Policy:</strong> Verified factual or numeric errors identified post-publication are corrected promptly with a transparent erratum notice.</div><div class="col-item"><strong>Copyright &amp; Reuse:</strong> Original editorial text © ideamile. Cited studies, figures, and guidelines remain the property of their respective rights holders and are subject to their applicable terms and licenses.</div>
+            </div>
+            <div class="col-disc"><strong>Educational &amp; Clinical Disclaimer:</strong> For licensed healthcare professionals as literature surveillance only. Does not establish a physician-patient relationship or replace clinical judgment, full-text evaluation, or local institutional protocols.</div>
+            
+              <div class="lp-bottom-bar">
+                <span>Published by ideamile</span>
+                <span>Vol. 1 · Issue 001</span>
+              </div>
+          </div>
+          
+            <div class="lp-next-box">
+              <strong>Next Issue:</strong> Vol. 1, Issue 002 · Expected early February 2027 (First week).
+            </div>
+        </div>
+      </section>
+  <script>(function(){var cur="all",qEl=document.getElementById("mobSearch");function applyF(){var q=(qEl&&qEl.value||"").trim().toLowerCase();document.querySelectorAll(".pub-article").forEach(function(el){var okC=(cur==="all")||(el.getAttribute("data-cat")===cur);var okQ=!q||(el.getAttribute("data-search")||"").indexOf(q)!==-1||el.textContent.toLowerCase().indexOf(q)!==-1;el.style.display=(okC&&okQ)?"":"none";});}document.querySelectorAll(".mchip").forEach(function(b){b.onclick=function(){document.querySelectorAll(".mchip").forEach(function(x){x.classList.remove("active");});b.classList.add("active");cur=b.getAttribute("data-f");applyF();};});if(qEl)qEl.oninput=applyF;var tb=document.getElementById("mobThemeBtn");if(tb)tb.onclick=function(){var dk=document.documentElement.classList.toggle("dark");tb.textContent=dk?"Light":"Dark";};})();</script>
+</body>
+</html>
